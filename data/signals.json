@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2",
-  "generated": "2026-11-29 23:13 UTC",
+  "generated": "2026-11-30 03:10 UTC",
   "cot_date": "2026-11-17",
   "global_state": {
     "geo_active": true,
@@ -18,24 +18,23 @@
   },
   "signals": [
     {
-      "key": "USDJPY",
-      "name": "USD/JPY",
-      "action": "BUY",
+      "key": "GBPUSD",
+      "name": "GBP/USD",
+      "action": "SELL",
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "A",
-      "score": 3.1,
+      "score": 2.97,
       "max_score": 5.0,
-      "score_pct": 62,
+      "score_pct": 59,
       "score_details": [
         {
           "kryss": "Trendbildet (SMA/momentum/align)",
           "id": "group_trend",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 1.0,
+          "poeng": 0.67,
           "drivers": [
-            "SMA200-align",
             "Momentum 20d +",
             "D1+4H kongruent"
           ]
@@ -45,18 +44,20 @@
           "id": "group_positioning",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.5,
+          "poeng": 1.0,
           "drivers": [
-            "OI stigende (bekrefter)"
+            "COT momentum +"
           ]
         },
         {
           "kryss": "Makrobilde (DXY/VIX/renter)",
           "id": "group_macro",
-          "verdi": false,
+          "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.5,
+          "drivers": [
+            "News risk_off (|s|=0.67) confirms"
+          ]
         },
         {
           "kryss": "Fundamentalt (asset-spesifikt)",
@@ -65,7 +66,7 @@
           "vekt": 1.0,
           "poeng": 0.8,
           "drivers": [
-            "FRED fund +1.60"
+            "FRED fund -1.60"
           ]
         },
         {
@@ -81,41 +82,40 @@
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
           "id": "group_structure",
-          "verdi": true,
+          "verdi": false,
           "vekt": 1.0,
-          "poeng": 0.8,
-          "drivers": [
-            "HTF-nivå w4"
-          ]
+          "poeng": 0.0,
+          "drivers": []
         }
       ],
       "driver_groups": {
         "trend": {
-          "score": 1.0,
+          "score": 0.67,
           "weight": 1.0,
           "drivers": [
-            "SMA200-align",
             "Momentum 20d +",
             "D1+4H kongruent"
           ]
         },
         "positioning": {
-          "score": 0.5,
+          "score": 1.0,
           "weight": 1.0,
           "drivers": [
-            "OI stigende (bekrefter)"
+            "COT momentum +"
           ]
         },
         "macro": {
-          "score": 0.0,
+          "score": 0.5,
           "weight": 1.0,
-          "drivers": []
+          "drivers": [
+            "News risk_off (|s|=0.67) confirms"
+          ]
         },
         "fundamental": {
           "score": 0.8,
           "weight": 1.0,
           "drivers": [
-            "FRED fund +1.60"
+            "FRED fund -1.60"
           ]
         },
         "risk": {
@@ -126,34 +126,32 @@
           ]
         },
         "structure": {
-          "score": 0.8,
+          "score": 0.0,
           "weight": 1.0,
-          "drivers": [
-            "HTF-nivå w4"
-          ]
+          "drivers": []
         }
       },
       "active_driver_groups": 4,
       "data_quality": "fresh",
       "quality_notes": [],
       "dir_override_reason": null,
-      "current": 159.51,
-      "entry": 159.28101,
-      "sl": 159.04036,
-      "t1": 159.966,
-      "t2": 159.966,
-      "rr_t1": 2.85,
-      "rr_t2": 2.85,
+      "current": 1.3084,
+      "entry": 1.31074,
+      "sl": 1.31354,
+      "t1": 1.30132,
+      "t2": 1.30132,
+      "rr_t1": 3.36,
+      "rr_t2": 3.36,
       "sl_type": "struktur",
-      "cot_bias": "SHORT",
-      "cot_pct": 6.1,
+      "cot_bias": "LONG",
+      "cot_pct": 12.3,
       "correlation_group": "usd_pairs",
       "adr_utilization": {
-        "pct": 14.7,
+        "pct": 31.5,
         "ok_for_scalp": true,
         "available": true
       },
-      "atr_d1": 0.80214,
+      "atr_d1": 0.00793,
       "horizon_config": {
         "confirmation_tf": "15min",
         "confirmation_max_candles": 8,
@@ -222,7 +220,7 @@
           "vekt": 1.0,
           "poeng": 0.5,
           "drivers": [
-            "News risk_off (|s|=1.00) confirms"
+            "News risk_off (|s|=0.67) confirms"
           ]
         },
         {
@@ -274,7 +272,7 @@
           "score": 0.5,
           "weight": 1.0,
           "drivers": [
-            "News risk_off (|s|=1.00) confirms"
+            "News risk_off (|s|=0.67) confirms"
           ]
         },
         "fundamental": {
@@ -388,7 +386,7 @@
           "vekt": 1.0,
           "poeng": 0.5,
           "drivers": [
-            "News risk_off (|s|=1.00) confirms"
+            "News risk_off (|s|=0.67) confirms"
           ]
         },
         {
@@ -442,7 +440,7 @@
           "score": 0.5,
           "weight": 1.0,
           "drivers": [
-            "News risk_off (|s|=1.00) confirms"
+            "News risk_off (|s|=0.67) confirms"
           ]
         },
         "fundamental": {
@@ -469,23 +467,23 @@
       "data_quality": "fresh",
       "quality_notes": [],
       "dir_override_reason": null,
-      "current": 1.09385,
+      "current": 1.09194,
       "entry": 1.09721,
-      "sl": 1.09933,
+      "sl": 1.09936,
       "t1": 1.08844,
       "t2": 1.08844,
-      "rr_t1": 4.15,
-      "rr_t2": 4.15,
+      "rr_t1": 4.09,
+      "rr_t2": 4.09,
       "sl_type": "struktur",
       "cot_bias": "SHORT",
       "cot_pct": 8.8,
       "correlation_group": "usd_pairs",
       "adr_utilization": {
-        "pct": 13.9,
+        "pct": 45.5,
         "ok_for_scalp": true,
         "available": true
       },
-      "atr_d1": 0.00689,
+      "atr_d1": 0.00708,
       "horizon_config": {
         "confirmation_tf": "15min",
         "confirmation_max_candles": 8,
@@ -757,9 +755,9 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-11-29T23:13:53Z",
+    "generated_at": "2026-11-30T03:10:35Z",
     "script": "push_signals.py",
-    "macro_date": "2026-11-29 23:08 UTC",
+    "macro_date": "2026-11-30 03:06 UTC",
     "cot_date": "2026-11-17"
   }
 }
