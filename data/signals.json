@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2",
-  "generated": "2026-11-30 03:10 UTC",
+  "generated": "2026-11-30 21:33 UTC",
   "cot_date": "2026-11-17",
   "global_state": {
     "geo_active": true,
@@ -56,7 +56,7 @@
           "vekt": 1.0,
           "poeng": 0.5,
           "drivers": [
-            "News risk_off (|s|=0.67) confirms"
+            "News risk_off (|s|=1.00) confirms"
           ]
         },
         {
@@ -108,7 +108,7 @@
           "score": 0.5,
           "weight": 1.0,
           "drivers": [
-            "News risk_off (|s|=0.67) confirms"
+            "News risk_off (|s|=1.00) confirms"
           ]
         },
         "fundamental": {
@@ -135,355 +135,23 @@
       "data_quality": "fresh",
       "quality_notes": [],
       "dir_override_reason": null,
-      "current": 1.3084,
+      "current": 1.30397,
       "entry": 1.31074,
-      "sl": 1.31354,
+      "sl": 1.3136,
       "t1": 1.30132,
-      "t2": 1.30132,
-      "rr_t1": 3.36,
-      "rr_t2": 3.36,
+      "t2": 1.30115,
+      "rr_t1": 3.29,
+      "rr_t2": 3.35,
       "sl_type": "struktur",
       "cot_bias": "LONG",
       "cot_pct": 12.3,
       "correlation_group": "usd_pairs",
       "adr_utilization": {
-        "pct": 31.5,
+        "pct": 32.2,
         "ok_for_scalp": true,
         "available": true
       },
-      "atr_d1": 0.00793,
-      "horizon_config": {
-        "confirmation_tf": "15min",
-        "confirmation_max_candles": 8,
-        "confirmation_escape_atr_factor": 0.7,
-        "confirmation_min_score": 2,
-        "confirmation_strict_score": 3,
-        "entry_zone_margin": 0.0025,
-        "entry_zone_margin_atr": 0.7,
-        "exit_t1_close_pct": 0.33,
-        "exit_t2_close_pct": 0.33,
-        "exit_trail_tf": "1H",
-        "exit_trail_atr_mult": {
-          "fx": 3.0,
-          "gold": 4.0,
-          "silver": 4.0,
-          "oil": 3.5,
-          "index": 3.0
-        },
-        "exit_ema_tf": "1H",
-        "exit_ema_period": 9,
-        "exit_timeout_partial_candles": 96,
-        "exit_timeout_partial_pct": 0.5,
-        "exit_timeout_full_hours": 120,
-        "exit_be_timeout_hours": 48,
-        "exit_event_close_hours": 2,
-        "exit_geo_spike_atr_mult": 3.0,
-        "sizing_base_risk_usd": 40
-      }
-    },
-    {
-      "key": "SPX",
-      "name": "S&P 500",
-      "action": "SELL",
-      "timeframe": "SWING",
-      "horizon": "SWING",
-      "grade": "A",
-      "score": 2.88,
-      "max_score": 5.0,
-      "score_pct": 58,
-      "score_details": [
-        {
-          "kryss": "Trendbildet (SMA/momentum/align)",
-          "id": "group_trend",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 0.67,
-          "drivers": [
-            "Momentum 20d +",
-            "D1+4H kongruent"
-          ]
-        },
-        {
-          "kryss": "COT-posisjonering",
-          "id": "group_positioning",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 0.71,
-          "drivers": [
-            "COT bias align (-10.6%)"
-          ]
-        },
-        {
-          "kryss": "Makrobilde (DXY/VIX/renter)",
-          "id": "group_macro",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 0.5,
-          "drivers": [
-            "News risk_off (|s|=0.67) confirms"
-          ]
-        },
-        {
-          "kryss": "Fundamentalt (asset-spesifikt)",
-          "id": "group_fundamental",
-          "verdi": false,
-          "vekt": 1.0,
-          "poeng": 0.0,
-          "drivers": []
-        },
-        {
-          "kryss": "Event-risiko (kalender/geo)",
-          "id": "group_risk",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 0.5,
-          "drivers": [
-            "Geo aktiv"
-          ]
-        },
-        {
-          "kryss": "Teknisk struktur (HTF/SMC)",
-          "id": "group_structure",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 1.0,
-          "drivers": [
-            "HTF-nivå w5"
-          ]
-        }
-      ],
-      "driver_groups": {
-        "trend": {
-          "score": 0.67,
-          "weight": 1.0,
-          "drivers": [
-            "Momentum 20d +",
-            "D1+4H kongruent"
-          ]
-        },
-        "positioning": {
-          "score": 0.71,
-          "weight": 1.0,
-          "drivers": [
-            "COT bias align (-10.6%)"
-          ]
-        },
-        "macro": {
-          "score": 0.5,
-          "weight": 1.0,
-          "drivers": [
-            "News risk_off (|s|=0.67) confirms"
-          ]
-        },
-        "fundamental": {
-          "score": 0.0,
-          "weight": 1.0,
-          "drivers": []
-        },
-        "risk": {
-          "score": 0.5,
-          "weight": 1.0,
-          "drivers": [
-            "Geo aktiv"
-          ]
-        },
-        "structure": {
-          "score": 1.0,
-          "weight": 1.0,
-          "drivers": [
-            "HTF-nivå w5"
-          ]
-        }
-      },
-      "active_driver_groups": 4,
-      "data_quality": "fresh",
-      "quality_notes": [],
-      "dir_override_reason": null,
-      "current": 7297.49,
-      "entry": 7415.64014,
-      "sl": 7551.3497,
-      "t1": 7182.77979,
-      "t2": 7168.2998,
-      "rr_t1": 1.72,
-      "rr_t2": 1.82,
-      "sl_type": "struktur",
-      "cot_bias": "SHORT",
-      "cot_pct": 10.6,
-      "correlation_group": "us_indices",
-      "adr_utilization": {
-        "pct": 102.9,
-        "ok_for_scalp": false,
-        "available": true
-      },
-      "atr_d1": 171.14788,
-      "horizon_config": {
-        "confirmation_tf": "15min",
-        "confirmation_max_candles": 8,
-        "confirmation_escape_atr_factor": 0.7,
-        "confirmation_min_score": 2,
-        "confirmation_strict_score": 3,
-        "entry_zone_margin": 0.0025,
-        "entry_zone_margin_atr": 0.7,
-        "exit_t1_close_pct": 0.33,
-        "exit_t2_close_pct": 0.33,
-        "exit_trail_tf": "1H",
-        "exit_trail_atr_mult": {
-          "fx": 3.0,
-          "gold": 4.0,
-          "silver": 4.0,
-          "oil": 3.5,
-          "index": 3.0
-        },
-        "exit_ema_tf": "1H",
-        "exit_ema_period": 9,
-        "exit_timeout_partial_candles": 96,
-        "exit_timeout_partial_pct": 0.5,
-        "exit_timeout_full_hours": 120,
-        "exit_be_timeout_hours": 48,
-        "exit_event_close_hours": 2,
-        "exit_geo_spike_atr_mult": 3.0,
-        "sizing_base_risk_usd": 40
-      }
-    },
-    {
-      "key": "EURUSD",
-      "name": "EUR/USD",
-      "action": "SELL",
-      "timeframe": "SWING",
-      "horizon": "SWING",
-      "grade": "B",
-      "score": 2.53,
-      "max_score": 5.0,
-      "score_pct": 51,
-      "score_details": [
-        {
-          "kryss": "Trendbildet (SMA/momentum/align)",
-          "id": "group_trend",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 0.67,
-          "drivers": [
-            "Momentum 20d +",
-            "D1+4H kongruent"
-          ]
-        },
-        {
-          "kryss": "COT-posisjonering",
-          "id": "group_positioning",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 0.57,
-          "drivers": [
-            "COT bias align (-8.8%)",
-            "COT momentum +",
-            "OI stigende mot retning (advarsel)"
-          ]
-        },
-        {
-          "kryss": "Makrobilde (DXY/VIX/renter)",
-          "id": "group_macro",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 0.5,
-          "drivers": [
-            "News risk_off (|s|=0.67) confirms"
-          ]
-        },
-        {
-          "kryss": "Fundamentalt (asset-spesifikt)",
-          "id": "group_fundamental",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 0.8,
-          "drivers": [
-            "FRED fund -1.60"
-          ]
-        },
-        {
-          "kryss": "Event-risiko (kalender/geo)",
-          "id": "group_risk",
-          "verdi": true,
-          "vekt": 1.0,
-          "poeng": 0.5,
-          "drivers": [
-            "Geo aktiv"
-          ]
-        },
-        {
-          "kryss": "Teknisk struktur (HTF/SMC)",
-          "id": "group_structure",
-          "verdi": false,
-          "vekt": 1.0,
-          "poeng": 0.0,
-          "drivers": []
-        }
-      ],
-      "driver_groups": {
-        "trend": {
-          "score": 0.67,
-          "weight": 1.0,
-          "drivers": [
-            "Momentum 20d +",
-            "D1+4H kongruent"
-          ]
-        },
-        "positioning": {
-          "score": 0.57,
-          "weight": 1.0,
-          "drivers": [
-            "COT bias align (-8.8%)",
-            "COT momentum +",
-            "OI stigende mot retning (advarsel)"
-          ]
-        },
-        "macro": {
-          "score": 0.5,
-          "weight": 1.0,
-          "drivers": [
-            "News risk_off (|s|=0.67) confirms"
-          ]
-        },
-        "fundamental": {
-          "score": 0.8,
-          "weight": 1.0,
-          "drivers": [
-            "FRED fund -1.60"
-          ]
-        },
-        "risk": {
-          "score": 0.5,
-          "weight": 1.0,
-          "drivers": [
-            "Geo aktiv"
-          ]
-        },
-        "structure": {
-          "score": 0.0,
-          "weight": 1.0,
-          "drivers": []
-        }
-      },
-      "active_driver_groups": 4,
-      "data_quality": "fresh",
-      "quality_notes": [],
-      "dir_override_reason": null,
-      "current": 1.09194,
-      "entry": 1.09721,
-      "sl": 1.09936,
-      "t1": 1.08844,
-      "t2": 1.08844,
-      "rr_t1": 4.09,
-      "rr_t2": 4.09,
-      "sl_type": "struktur",
-      "cot_bias": "SHORT",
-      "cot_pct": 8.8,
-      "correlation_group": "usd_pairs",
-      "adr_utilization": {
-        "pct": 45.5,
-        "ok_for_scalp": true,
-        "available": true
-      },
-      "atr_d1": 0.00708,
+      "atr_d1": 0.00834,
       "horizon_config": {
         "confirmation_tf": "15min",
         "confirmation_max_candles": 8,
@@ -520,7 +188,7 @@
       "timeframe": "MAKRO",
       "horizon": "MAKRO",
       "grade": "A",
-      "score": 8.4,
+      "score": 7.4,
       "max_score": 18,
       "current": 18.77,
       "entry": 18.75,
@@ -564,12 +232,12 @@
       },
       "data_quality": "fresh",
       "quality_notes": [],
-      "yield_score": 60,
-      "weather_outlook": "flom",
+      "yield_score": 68,
+      "weather_outlook": "vått",
       "drivers": [
         "UNICA: mix sukker 46.6% (-6.2pp) → tight supply",
-        "Bedrock A+ BUY bekrefter (score 10.6)",
-        "Værstress i Brasil – São Paulo (Center-South sukker) (flom)",
+        "Bedrock A+ BUY bekrefter (score 10.5)",
+        "Værstress i Brasil – São Paulo (Center-South sukker) (vått)",
         "2 risiko-regioner"
       ]
     },
@@ -582,16 +250,16 @@
       "grade": "B",
       "score": 6.7,
       "max_score": 18,
-      "current": 591.0,
-      "entry": 591.46,
-      "sl": 612.97,
-      "t1": 540.0,
-      "t2": 530.0,
-      "rr_t1": 2.39,
-      "rr_t2": 2.86,
+      "current": 596.25,
+      "entry": 596.72,
+      "sl": 618.42,
+      "t1": 550.0,
+      "t2": 540.0,
+      "rr_t1": 2.15,
+      "rr_t2": 2.61,
       "sl_type": "atr_prosent",
       "cot_bias": "bear",
-      "atr_d1": 10.76,
+      "atr_d1": 10.85,
       "source": "agri_fundamental",
       "correlation_group": "grains",
       "horizon_config": {
@@ -690,7 +358,7 @@
         "Struktur: Conab YoY +19.6% (cafe_total) → overflod vs forrige safra",
         "Bedrock A SELL bekrefter (score 8.9)",
         "Værstress i Brasil – Kafferegionen (vått)",
-        "2 risiko-regioner"
+        "COT: spekulanter øker long (net +6% av OI)"
       ]
     },
     {
@@ -700,18 +368,18 @@
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "B",
-      "score": 5.9,
+      "score": 6.3,
       "max_score": 18,
-      "current": 1266.25,
-      "entry": 1266.82,
-      "sl": 1293.41,
+      "current": 1271.25,
+      "entry": 1271.82,
+      "sl": 1298.52,
       "t1": 1211.0,
       "t2": 1200.0,
-      "rr_t1": 2.1,
-      "rr_t2": 2.51,
+      "rr_t1": 2.28,
+      "rr_t2": 2.69,
       "sl_type": "atr_prosent",
       "cot_bias": "bull",
-      "atr_d1": 13.3,
+      "atr_d1": 13.35,
       "source": "agri_fundamental",
       "correlation_group": "grains",
       "horizon_config": {
@@ -745,19 +413,79 @@
       "data_quality": "fresh",
       "quality_notes": [],
       "yield_score": 76,
-      "weather_outlook": "vått",
+      "weather_outlook": "normalt",
       "drivers": [
         "Bedrock A SELL bekrefter (score 10.2)",
-        "Værstress i Brazil – Mato Grosso (vått)",
         "COT: spekulanter øker long (net +11% av OI)",
-        "CONAB Brasil soja: +0.7% YoY (↑ vekst)"
+        "CONAB Brasil soja: +0.7% YoY (↑ vekst)",
+        "Bedrock: A SELL makro publisert (score 10.2)"
+      ]
+    },
+    {
+      "key": "Corn",
+      "name": "Mais",
+      "action": "SELL",
+      "timeframe": "SWING",
+      "horizon": "SWING",
+      "grade": "B",
+      "score": 5.1,
+      "max_score": 18,
+      "current": 463.0,
+      "entry": 463.29,
+      "sl": 476.9,
+      "t1": 430.0,
+      "t2": 424.75,
+      "rr_t1": 2.45,
+      "rr_t2": 2.83,
+      "sl_type": "atr_prosent",
+      "cot_bias": "bear",
+      "atr_d1": 6.81,
+      "source": "agri_fundamental",
+      "correlation_group": "grains",
+      "horizon_config": {
+        "confirmation_tf": "15min",
+        "confirmation_max_candles": 8,
+        "confirmation_escape_atr_factor": 0.7,
+        "confirmation_min_score": 2,
+        "confirmation_strict_score": 3,
+        "entry_zone_margin": 0.0025,
+        "entry_zone_margin_atr": 0.7,
+        "exit_t1_close_pct": 0.33,
+        "exit_t2_close_pct": 0.33,
+        "exit_trail_tf": "1H",
+        "exit_trail_atr_mult": {
+          "fx": 3.0,
+          "gold": 4.0,
+          "silver": 4.0,
+          "oil": 3.5,
+          "index": 3.0
+        },
+        "exit_ema_tf": "1H",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 96,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_hours": 120,
+        "exit_be_timeout_hours": 48,
+        "exit_event_close_hours": 2,
+        "exit_geo_spike_atr_mult": 3.0,
+        "sizing_base_risk_usd": 40
+      },
+      "data_quality": "fresh",
+      "quality_notes": [],
+      "yield_score": 80,
+      "weather_outlook": "normalt",
+      "drivers": [
+        "Bedrock A SELL bekrefter (score 10.7)",
+        "COT: bear BLANDET (net -1%)",
+        "CONAB Brasil mais: +2.4% YoY (↑ vekst)",
+        "Bedrock: A SELL makro publisert (score 10.7)"
       ]
     }
   ],
   "_meta": {
-    "generated_at": "2026-11-30T03:10:35Z",
+    "generated_at": "2026-11-30T21:33:38Z",
     "script": "push_signals.py",
-    "macro_date": "2026-11-30 03:06 UTC",
+    "macro_date": "2026-11-30 21:29 UTC",
     "cot_date": "2026-11-17"
   }
 }
