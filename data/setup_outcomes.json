@@ -468,9 +468,12 @@
    "source": "technical",
    "atr_d1": 171.14788,
    "first_seen": "2026-11-27T19:01:55Z",
-   "status": "pending",
+   "status": "active",
    "entry_weight": 5,
-   "t1_quality": "htf"
+   "t1_quality": "htf",
+   "activated_at": "2026-12-01T20:30:00Z",
+   "mfe": 17.68994,
+   "mae": 1.71972
   },
   {
    "id": "SPX|SELL|7415.64014|7549.24484|6882.66016",
@@ -489,31 +492,12 @@
    "source": "technical",
    "atr_d1": 160.6236,
    "first_seen": "2026-12-01T15:02:02Z",
-   "status": "pending",
-   "entry_weight": 5,
-   "t1_quality": "htf"
-  },
-  {
-   "id": "Wheat|SELL|588.21000|620.30000|540.00000",
-   "key": "Wheat",
-   "direction": "SELL",
-   "entry": 588.21,
-   "sl": 620.3,
-   "t1": 540.0,
-   "t2": 530.0,
-   "rr_t1": 1.5,
-   "horizon": "MAKRO",
-   "grade": "A",
-   "score": 7.7,
-   "t1_source": "rn540",
-   "sl_type": "atr_prosent",
-   "source": "agri_fundamental",
-   "atr_d1": 10.7,
-   "first_seen": "2026-11-16T21:14:09Z",
    "status": "active",
-   "activated_at": "2026-11-18T16:00:00Z",
-   "mfe": 24.21,
-   "mae": 14.04
+   "entry_weight": 5,
+   "t1_quality": "htf",
+   "activated_at": "2026-12-01T20:30:00Z",
+   "mfe": 17.68994,
+   "mae": 1.71972
   },
   {
    "id": "Wheat|SELL|612.48000|645.90000|560.00000",
@@ -594,7 +578,7 @@
    "first_seen": "2026-12-01T15:02:02Z",
    "status": "active",
    "activated_at": "2026-12-01T16:00:00Z",
-   "mfe": 0.71,
+   "mfe": 1.21,
    "mae": 5.29
   },
   {
@@ -890,6 +874,27 @@
    "t1_quality": "htf"
   },
   {
+   "id": "USDJPY|BUY|160.62000|159.77100|162.83600",
+   "key": "USDJPY",
+   "direction": "BUY",
+   "entry": 160.62,
+   "sl": 159.771,
+   "t1": 162.836,
+   "t2": 163.979,
+   "rr_t1": 2.61,
+   "horizon": "SWING",
+   "grade": "A",
+   "score": 3.0,
+   "t1_source": "D1",
+   "sl_type": "struktur",
+   "source": "technical",
+   "atr_d1": 0.77328,
+   "first_seen": "2026-12-01T23:02:12Z",
+   "status": "pending",
+   "entry_weight": 3,
+   "t1_quality": "htf"
+  },
+  {
    "id": "Silver|SELL|47.61500|48.41511|40.05200",
    "key": "Silver",
    "direction": "SELL",
@@ -1140,6 +1145,27 @@
    "source": "technical",
    "atr_d1": 0.00768,
    "first_seen": "2026-12-01T19:02:00Z",
+   "status": "pending",
+   "entry_weight": 4,
+   "t1_quality": "htf"
+  },
+  {
+   "id": "GBPUSD|SELL|1.30953|1.31336|1.30132",
+   "key": "GBPUSD",
+   "direction": "SELL",
+   "entry": 1.30953,
+   "sl": 1.31336,
+   "t1": 1.30132,
+   "t2": 1.30115,
+   "rr_t1": 2.15,
+   "horizon": "MAKRO",
+   "grade": "A",
+   "score": 3.87,
+   "t1_source": "PWL",
+   "sl_type": "struktur+floor",
+   "source": "technical",
+   "atr_d1": 0.00764,
+   "first_seen": "2026-12-01T23:02:12Z",
    "status": "pending",
    "entry_weight": 4,
    "t1_quality": "htf"
@@ -41777,10 +41803,33 @@
    "mfe": 0.0106,
    "mae": 0.00174,
    "closed_at": "2026-12-01T15:00:00Z"
+  },
+  {
+   "id": "Wheat|SELL|588.21000|620.30000|540.00000",
+   "key": "Wheat",
+   "direction": "SELL",
+   "entry": 588.21,
+   "sl": 620.3,
+   "t1": 540.0,
+   "t2": 530.0,
+   "rr_t1": 1.5,
+   "horizon": "MAKRO",
+   "grade": "A",
+   "score": 7.7,
+   "t1_source": "rn540",
+   "sl_type": "atr_prosent",
+   "source": "agri_fundamental",
+   "atr_d1": 10.7,
+   "first_seen": "2026-11-16T21:14:09Z",
+   "status": "timeout",
+   "activated_at": "2026-11-18T16:00:00Z",
+   "mfe": 24.21,
+   "mae": 14.04,
+   "closed_at": "2026-12-01T23:02:13Z"
   }
  ],
  "stats": {
-  "n_closed": 1741,
+  "n_closed": 1742,
   "by_horizon": {
    "SWING": {
     "t1": 89,
@@ -41804,7 +41853,7 @@
     "t1": 36,
     "sl": 39,
     "ambiguous": 0,
-    "timeout": 30,
+    "timeout": 31,
     "expired": 8,
     "hit_rate_pct": 48.0,
     "n_decided": 75
@@ -41815,7 +41864,7 @@
     "t1": 96,
     "sl": 291,
     "ambiguous": 2,
-    "timeout": 108,
+    "timeout": 109,
     "expired": 339,
     "hit_rate_pct": 24.7,
     "n_decided": 389
@@ -42141,7 +42190,7 @@
     "t1": 0,
     "sl": 0,
     "ambiguous": 0,
-    "timeout": 17,
+    "timeout": 18,
     "expired": 1,
     "hit_rate_pct": null,
     "n_decided": 0
@@ -42449,7 +42498,7 @@
     "t1": 34,
     "sl": 85,
     "ambiguous": 0,
-    "timeout": 246,
+    "timeout": 247,
     "expired": 111,
     "hit_rate_pct": 28.6,
     "n_decided": 119
@@ -42595,7 +42644,7 @@
     "t1": 1,
     "sl": 9,
     "ambiguous": 0,
-    "timeout": 49,
+    "timeout": 50,
     "expired": 18,
     "hit_rate_pct": 10.0,
     "n_decided": 10
@@ -42611,5 +42660,5 @@
    }
   }
  },
- "updated": "2026-12-01T19:02:02Z"
+ "updated": "2026-12-01T23:02:14Z"
 }
