@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2",
-  "generated": "2026-12-02 03:04 UTC",
+  "generated": "2026-12-02 20:01 UTC",
   "cot_date": "2026-11-17",
   "global_state": {
     "geo_active": true,
@@ -24,9 +24,9 @@
       "timeframe": "MAKRO",
       "horizon": "MAKRO",
       "grade": "A",
-      "score": 3.69,
+      "score": 3.84,
       "max_score": 5.2,
-      "score_pct": 71,
+      "score_pct": 74,
       "score_details": [
         {
           "kryss": "Trendbildet (SMA/momentum/align)",
@@ -84,9 +84,9 @@
           "id": "group_structure",
           "verdi": true,
           "vekt": 0.5,
-          "poeng": 0.35,
+          "poeng": 0.5,
           "drivers": [
-            "SMC-bekreftelse"
+            "HTF-nivå w5"
           ]
         }
       ],
@@ -128,10 +128,10 @@
           ]
         },
         "structure": {
-          "score": 0.7,
+          "score": 1.0,
           "weight": 0.5,
           "drivers": [
-            "SMC-bekreftelse"
+            "HTF-nivå w5"
           ]
         }
       },
@@ -139,23 +139,23 @@
       "data_quality": "fresh",
       "quality_notes": [],
       "dir_override_reason": null,
-      "current": 1.30164,
+      "current": 1.30157,
       "entry": 1.30923,
-      "sl": 1.31272,
-      "t1": 1.3012,
-      "t2": 1.3012,
-      "rr_t1": 2.3,
-      "rr_t2": 2.3,
-      "sl_type": "struktur+floor",
+      "sl": 1.31341,
+      "t1": 1.30031,
+      "t2": 1.30031,
+      "rr_t1": 2.13,
+      "rr_t2": 2.13,
+      "sl_type": "struktur",
       "cot_bias": "LONG",
       "cot_pct": 12.3,
       "correlation_group": "usd_pairs",
       "adr_utilization": {
-        "pct": 13.1,
+        "pct": 41.1,
         "ok_for_scalp": true,
         "available": true
       },
-      "atr_d1": 0.00699,
+      "atr_d1": 0.00705,
       "horizon_config": {
         "confirmation_tf": "1H",
         "confirmation_max_candles": 6,
@@ -305,23 +305,23 @@
       "data_quality": "fresh",
       "quality_notes": [],
       "dir_override_reason": null,
-      "current": 160.75,
+      "current": 160.82,
       "entry": 160.62,
-      "sl": 159.77536,
+      "sl": 160.29664,
       "t1": 162.836,
       "t2": 163.979,
-      "rr_t1": 2.62,
-      "rr_t2": 3.98,
+      "rr_t1": 6.85,
+      "rr_t2": 10.39,
       "sl_type": "struktur",
       "cot_bias": "SHORT",
       "cot_pct": 6.1,
       "correlation_group": "usd_pairs",
       "adr_utilization": {
-        "pct": 29.3,
+        "pct": 68.7,
         "ok_for_scalp": true,
         "available": true
       },
-      "atr_d1": 0.74421,
+      "atr_d1": 0.789,
       "horizon_config": {
         "confirmation_tf": "15min",
         "confirmation_max_candles": 8,
@@ -352,21 +352,141 @@
       }
     },
     {
+      "key": "Wheat",
+      "name": "Hvete",
+      "action": "SELL",
+      "timeframe": "SWING",
+      "horizon": "SWING",
+      "grade": "B",
+      "score": 6.4,
+      "max_score": 18,
+      "current": 599.0,
+      "entry": 599.47,
+      "sl": 621.27,
+      "t1": 550.0,
+      "t2": 540.0,
+      "rr_t1": 2.27,
+      "rr_t2": 2.73,
+      "sl_type": "atr_prosent",
+      "cot_bias": "bear",
+      "atr_d1": 10.9,
+      "source": "agri_fundamental",
+      "correlation_group": "grains",
+      "horizon_config": {
+        "confirmation_tf": "15min",
+        "confirmation_max_candles": 8,
+        "confirmation_escape_atr_factor": 0.7,
+        "confirmation_min_score": 2,
+        "confirmation_strict_score": 3,
+        "entry_zone_margin": 0.0025,
+        "entry_zone_margin_atr": 0.7,
+        "exit_t1_close_pct": 0.33,
+        "exit_t2_close_pct": 0.33,
+        "exit_trail_tf": "1H",
+        "exit_trail_atr_mult": {
+          "fx": 3.0,
+          "gold": 4.0,
+          "silver": 4.0,
+          "oil": 3.5,
+          "index": 3.0
+        },
+        "exit_ema_tf": "1H",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 96,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_hours": 120,
+        "exit_be_timeout_hours": 48,
+        "exit_event_close_hours": 2,
+        "exit_geo_spike_atr_mult": 3.0,
+        "sizing_base_risk_usd": 40
+      },
+      "data_quality": "fresh",
+      "quality_notes": [],
+      "yield_score": 94,
+      "weather_outlook": "tørke",
+      "drivers": [
+        "Bedrock A SELL bekrefter (score 10.1)",
+        "Værstress i Australia – Hvetebeltet (tørke)",
+        "2 risiko-regioner",
+        "COT: bear BLANDET (net -0%)"
+      ]
+    },
+    {
+      "key": "Coffee",
+      "name": "Kaffe",
+      "action": "SELL",
+      "timeframe": "SWING",
+      "horizon": "SWING",
+      "grade": "B",
+      "score": 6.4,
+      "max_score": 18,
+      "current": 267.25,
+      "entry": 267.54,
+      "sl": 281.01,
+      "t1": 240.0,
+      "t2": 230.0,
+      "rr_t1": 2.04,
+      "rr_t2": 2.79,
+      "sl_type": "atr_prosent",
+      "cot_bias": "bull",
+      "atr_d1": 6.73,
+      "source": "agri_fundamental",
+      "correlation_group": "softs",
+      "horizon_config": {
+        "confirmation_tf": "15min",
+        "confirmation_max_candles": 8,
+        "confirmation_escape_atr_factor": 0.7,
+        "confirmation_min_score": 2,
+        "confirmation_strict_score": 3,
+        "entry_zone_margin": 0.0025,
+        "entry_zone_margin_atr": 0.7,
+        "exit_t1_close_pct": 0.33,
+        "exit_t2_close_pct": 0.33,
+        "exit_trail_tf": "1H",
+        "exit_trail_atr_mult": {
+          "fx": 3.0,
+          "gold": 4.0,
+          "silver": 4.0,
+          "oil": 3.5,
+          "index": 3.0
+        },
+        "exit_ema_tf": "1H",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 96,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_hours": 120,
+        "exit_be_timeout_hours": 48,
+        "exit_event_close_hours": 2,
+        "exit_geo_spike_atr_mult": 3.0,
+        "sizing_base_risk_usd": 40
+      },
+      "data_quality": "fresh",
+      "quality_notes": [],
+      "yield_score": 80,
+      "weather_outlook": "vått",
+      "drivers": [
+        "Struktur: Conab YoY +19.6% (cafe_total) → overflod vs forrige safra",
+        "Bedrock A SELL bekrefter (score 8.8)",
+        "Værstress i Brasil – Kafferegionen (vått)",
+        "2 risiko-regioner"
+      ]
+    },
+    {
       "key": "Sugar",
       "name": "Sukker",
       "action": "BUY",
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "B",
-      "score": 6.7,
+      "score": 6.2,
       "max_score": 18,
-      "current": 18.27,
-      "entry": 18.25,
-      "sl": 17.28,
+      "current": 18.299999,
+      "entry": 18.28,
+      "sl": 17.31,
       "t1": 20.5,
       "t2": 21.0,
-      "rr_t1": 2.32,
-      "rr_t2": 2.84,
+      "rr_t1": 2.29,
+      "rr_t2": 2.8,
       "sl_type": "atr_prosent",
       "cot_bias": "bull",
       "atr_d1": 0.49,
@@ -402,7 +522,7 @@
       },
       "data_quality": "fresh",
       "quality_notes": [],
-      "yield_score": null,
+      "yield_score": 73,
       "weather_outlook": "tørt",
       "drivers": [
         "UNICA: mix sukker 46.6% (-6.2pp) → tight supply",
@@ -413,9 +533,9 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-02T03:04:24Z",
+    "generated_at": "2026-12-02T20:01:54Z",
     "script": "push_signals.py",
-    "macro_date": "2026-12-02 03:01 UTC",
+    "macro_date": "2026-12-02 20:00 UTC",
     "cot_date": "2026-11-17"
   }
 }
