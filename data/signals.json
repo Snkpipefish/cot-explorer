@@ -1,7 +1,7 @@
 {
   "schema_version": "2.2",
-  "generated": "2026-12-04 21:18 UTC",
-  "cot_date": "2026-11-17",
+  "generated": "2026-12-04 23:10 UTC",
+  "cot_date": "2026-12-01",
   "global_state": {
     "geo_active": true,
     "vix_regime": "elevated",
@@ -18,15 +18,15 @@
   },
   "signals": [
     {
-      "key": "Silver",
-      "name": "Sølv",
+      "key": "SPX",
+      "name": "S&P 500",
       "action": "SELL",
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "B",
-      "score": 2.72,
+      "score": 2.58,
       "max_score": 5.0,
-      "score_pct": 54,
+      "score_pct": 52,
       "score_details": [
         {
           "kryss": "Trendbildet (SMA/momentum/align)",
@@ -44,10 +44,10 @@
           "id": "group_positioning",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.35,
+          "poeng": 0.81,
           "drivers": [
-            "COT momentum +",
-            "OI stigende mot retning (advarsel)"
+            "COT bias align (-10.9%)",
+            "COT momentum +"
           ]
         },
         {
@@ -55,9 +55,9 @@
           "id": "group_macro",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.71,
+          "poeng": 0.5,
           "drivers": [
-            "Real yields høye (2.91%)"
+            "News risk_off (|s|=1.00) confirms"
           ]
         },
         {
@@ -83,9 +83,9 @@
           "id": "group_structure",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 1.0,
+          "poeng": 0.6,
           "drivers": [
-            "HTF-nivå w5"
+            "HTF-nivå w3"
           ]
         }
       ],
@@ -99,18 +99,18 @@
           ]
         },
         "positioning": {
-          "score": 0.35,
+          "score": 0.81,
           "weight": 1.0,
           "drivers": [
-            "COT momentum +",
-            "OI stigende mot retning (advarsel)"
+            "COT bias align (-10.9%)",
+            "COT momentum +"
           ]
         },
         "macro": {
-          "score": 0.71,
+          "score": 0.5,
           "weight": 1.0,
           "drivers": [
-            "Real yields høye (2.91%)"
+            "News risk_off (|s|=1.00) confirms"
           ]
         },
         "fundamental": {
@@ -126,10 +126,10 @@
           ]
         },
         "structure": {
-          "score": 1.0,
+          "score": 0.6,
           "weight": 1.0,
           "drivers": [
-            "HTF-nivå w5"
+            "HTF-nivå w3"
           ]
         }
       },
@@ -137,23 +137,23 @@
       "data_quality": "fresh",
       "quality_notes": [],
       "dir_override_reason": null,
-      "current": 46.33,
-      "entry": 46.415,
-      "sl": 47.11095,
-      "t1": 43.96,
-      "t2": 43.2,
-      "rr_t1": 3.53,
-      "rr_t2": 4.62,
+      "current": 7297.07,
+      "entry": 7405.97998,
+      "sl": 7458.38842,
+      "t1": 6970.10986,
+      "t2": 6895.36263,
+      "rr_t1": 8.32,
+      "rr_t2": 9.74,
       "sl_type": "struktur",
-      "cot_bias": "NØYTRAL",
-      "cot_pct": 1.0,
-      "correlation_group": "precious_metals",
+      "cot_bias": "SHORT",
+      "cot_pct": 10.9,
+      "correlation_group": "us_indices",
       "adr_utilization": {
-        "pct": 62.2,
+        "pct": 54.2,
         "ok_for_scalp": true,
         "available": true
       },
-      "atr_d1": 2.24379,
+      "atr_d1": 155.14282,
       "horizon_config": {
         "confirmation_tf": "15min",
         "confirmation_max_candles": 8,
@@ -360,14 +360,14 @@
         "Struktur: Conab YoY +19.6% (cafe_total) → overflod vs forrige safra",
         "Bedrock A SELL bekrefter (score 8.8)",
         "Værstress i Brasil – Kafferegionen (vått)",
-        "COT: spekulanter øker long (net +6% av OI)"
+        "COT: spekulanter øker long (net +3% av OI)"
       ]
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-04T21:18:39Z",
+    "generated_at": "2026-12-04T23:10:38Z",
     "script": "push_signals.py",
-    "macro_date": "2026-12-04 21:14 UTC",
-    "cot_date": "2026-11-17"
+    "macro_date": "2026-12-04 23:06 UTC",
+    "cot_date": "2026-12-01"
   }
 }
