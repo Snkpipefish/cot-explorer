@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2",
-  "generated": "2026-12-09 23:10 UTC",
+  "generated": "2026-12-10 12:12 UTC",
   "cot_date": "2026-12-01",
   "global_state": {
     "geo_active": true,
@@ -17,6 +17,176 @@
     "oil_min_sl_pips": 25
   },
   "signals": [
+    {
+      "key": "EURUSD",
+      "name": "EUR/USD",
+      "action": "SELL",
+      "timeframe": "SWING",
+      "horizon": "SWING",
+      "grade": "A",
+      "score": 3.13,
+      "max_score": 5.0,
+      "score_pct": 63,
+      "score_details": [
+        {
+          "kryss": "Trendbildet (SMA/momentum/align)",
+          "id": "group_trend",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.67,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        {
+          "kryss": "COT-posisjonering",
+          "id": "group_positioning",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 1.0,
+          "drivers": [
+            "COT bias align (-6.9%)",
+            "COT momentum +"
+          ]
+        },
+        {
+          "kryss": "Makrobilde (DXY/VIX/renter)",
+          "id": "group_macro",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.5,
+          "drivers": [
+            "News risk_off (|s|=1.00) confirms"
+          ]
+        },
+        {
+          "kryss": "Fundamentalt (asset-spesifikt)",
+          "id": "group_fundamental",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.36,
+          "drivers": [
+            "FRED fund -0.72"
+          ]
+        },
+        {
+          "kryss": "Event-risiko (kalender/geo)",
+          "id": "group_risk",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.5,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        {
+          "kryss": "Teknisk struktur (HTF/SMC)",
+          "id": "group_structure",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.6,
+          "drivers": [
+            "HTF-nivå w3"
+          ]
+        }
+      ],
+      "driver_groups": {
+        "trend": {
+          "score": 0.67,
+          "weight": 1.0,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        "positioning": {
+          "score": 1.0,
+          "weight": 1.0,
+          "drivers": [
+            "COT bias align (-6.9%)",
+            "COT momentum +"
+          ]
+        },
+        "macro": {
+          "score": 0.5,
+          "weight": 1.0,
+          "drivers": [
+            "News risk_off (|s|=1.00) confirms"
+          ]
+        },
+        "fundamental": {
+          "score": 0.36,
+          "weight": 1.0,
+          "drivers": [
+            "FRED fund -0.72"
+          ]
+        },
+        "risk": {
+          "score": 0.5,
+          "weight": 1.0,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        "structure": {
+          "score": 0.6,
+          "weight": 1.0,
+          "drivers": [
+            "HTF-nivå w3"
+          ]
+        }
+      },
+      "active_driver_groups": 5,
+      "data_quality": "fresh",
+      "quality_notes": [],
+      "dir_override_reason": null,
+      "current": 1.08637,
+      "entry": 1.09266,
+      "sl": 1.09464,
+      "t1": 1.0852,
+      "t2": 1.08483,
+      "rr_t1": 3.76,
+      "rr_t2": 3.95,
+      "sl_type": "struktur+floor",
+      "cot_bias": "SHORT",
+      "cot_pct": 6.9,
+      "correlation_group": "usd_pairs",
+      "adr_utilization": {
+        "pct": 62.5,
+        "ok_for_scalp": true,
+        "available": true
+      },
+      "atr_d1": 0.00662,
+      "horizon_config": {
+        "confirmation_tf": "15min",
+        "confirmation_max_candles": 8,
+        "confirmation_escape_atr_factor": 0.7,
+        "confirmation_min_score": 2,
+        "confirmation_strict_score": 3,
+        "entry_zone_margin": 0.0025,
+        "entry_zone_margin_atr": 0.7,
+        "exit_t1_close_pct": 0.33,
+        "exit_t2_close_pct": 0.33,
+        "exit_trail_tf": "1H",
+        "exit_trail_atr_mult": {
+          "fx": 3.0,
+          "gold": 4.0,
+          "silver": 4.0,
+          "oil": 3.5,
+          "index": 3.0
+        },
+        "exit_ema_tf": "1H",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 96,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_hours": 120,
+        "exit_be_timeout_hours": 48,
+        "exit_event_close_hours": 2,
+        "exit_geo_spike_atr_mult": 3.0,
+        "sizing_base_risk_usd": 40
+      }
+    },
     {
       "key": "SPX",
       "name": "S&P 500",
@@ -57,7 +227,7 @@
           "vekt": 1.0,
           "poeng": 0.5,
           "drivers": [
-            "News risk_off (|s|=0.50) confirms"
+            "News risk_off (|s|=1.00) confirms"
           ]
         },
         {
@@ -110,7 +280,7 @@
           "score": 0.5,
           "weight": 1.0,
           "drivers": [
-            "News risk_off (|s|=0.50) confirms"
+            "News risk_off (|s|=1.00) confirms"
           ]
         },
         "fundamental": {
@@ -184,25 +354,24 @@
       }
     },
     {
-      "key": "EURUSD",
-      "name": "EUR/USD",
+      "key": "Gold",
+      "name": "Gull",
       "action": "SELL",
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "B",
-      "score": 2.53,
+      "score": 2.62,
       "max_score": 5.0,
-      "score_pct": 51,
+      "score_pct": 52,
       "score_details": [
         {
           "kryss": "Trendbildet (SMA/momentum/align)",
           "id": "group_trend",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.67,
+          "poeng": 0.33,
           "drivers": [
-            "Momentum 20d +",
-            "D1+4H kongruent"
+            "Momentum 20d +"
           ]
         },
         {
@@ -212,7 +381,6 @@
           "vekt": 1.0,
           "poeng": 1.0,
           "drivers": [
-            "COT bias align (-6.9%)",
             "COT momentum +"
           ]
         },
@@ -221,20 +389,18 @@
           "id": "group_macro",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.5,
+          "poeng": 0.69,
           "drivers": [
-            "News risk_off (|s|=0.50) confirms"
+            "Real yields høye (2.88%)"
           ]
         },
         {
           "kryss": "Fundamentalt (asset-spesifikt)",
           "id": "group_fundamental",
-          "verdi": true,
+          "verdi": false,
           "vekt": 1.0,
-          "poeng": 0.36,
-          "drivers": [
-            "FRED fund -0.72"
-          ]
+          "poeng": 0.0,
+          "drivers": []
         },
         {
           "kryss": "Event-risiko (kalender/geo)",
@@ -249,42 +415,40 @@
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
           "id": "group_structure",
-          "verdi": false,
+          "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.6,
+          "drivers": [
+            "HTF-nivå w3"
+          ]
         }
       ],
       "driver_groups": {
         "trend": {
-          "score": 0.67,
+          "score": 0.33,
           "weight": 1.0,
           "drivers": [
-            "Momentum 20d +",
-            "D1+4H kongruent"
+            "Momentum 20d +"
           ]
         },
         "positioning": {
           "score": 1.0,
           "weight": 1.0,
           "drivers": [
-            "COT bias align (-6.9%)",
             "COT momentum +"
           ]
         },
         "macro": {
-          "score": 0.5,
+          "score": 0.69,
           "weight": 1.0,
           "drivers": [
-            "News risk_off (|s|=0.50) confirms"
+            "Real yields høye (2.88%)"
           ]
         },
         "fundamental": {
-          "score": 0.36,
+          "score": 0.0,
           "weight": 1.0,
-          "drivers": [
-            "FRED fund -0.72"
-          ]
+          "drivers": []
         },
         "risk": {
           "score": 0.5,
@@ -294,32 +458,34 @@
           ]
         },
         "structure": {
-          "score": 0.0,
+          "score": 0.6,
           "weight": 1.0,
-          "drivers": []
+          "drivers": [
+            "HTF-nivå w3"
+          ]
         }
       },
       "active_driver_groups": 4,
       "data_quality": "fresh",
       "quality_notes": [],
       "dir_override_reason": null,
-      "current": 1.08956,
-      "entry": 1.09324,
-      "sl": 1.09926,
-      "t1": 1.0797,
-      "t2": 1.0797,
-      "rr_t1": 2.25,
-      "rr_t2": 2.25,
+      "current": 3801.4,
+      "entry": 3881.19995,
+      "sl": 3925.5,
+      "t1": 3594.80005,
+      "t2": 3594.80005,
+      "rr_t1": 6.47,
+      "rr_t2": 6.47,
       "sl_type": "struktur",
-      "cot_bias": "SHORT",
-      "cot_pct": 6.9,
-      "correlation_group": "usd_pairs",
+      "cot_bias": "LONG",
+      "cot_pct": 26.4,
+      "correlation_group": "precious_metals",
       "adr_utilization": {
-        "pct": 127.0,
-        "ok_for_scalp": false,
+        "pct": 27.5,
+        "ok_for_scalp": true,
         "available": true
       },
-      "atr_d1": 0.00641,
+      "atr_d1": 126.00002,
       "horizon_config": {
         "confirmation_tf": "15min",
         "confirmation_max_candles": 8,
@@ -350,86 +516,188 @@
       }
     },
     {
-      "key": "Coffee",
-      "name": "Kaffe",
+      "key": "NAS100",
+      "name": "Nasdaq",
       "action": "SELL",
-      "timeframe": "MAKRO",
-      "horizon": "MAKRO",
-      "grade": "A",
-      "score": 7.4,
-      "max_score": 18,
-      "current": 274.549988,
-      "entry": 274.85,
-      "sl": 295.61,
-      "t1": 257.55,
-      "t2": 250.0,
-      "rr_t1": 0.83,
-      "rr_t2": 1.2,
-      "sl_type": "atr_prosent",
-      "cot_bias": "bull",
-      "atr_d1": 6.92,
-      "source": "agri_fundamental",
-      "correlation_group": "softs",
-      "horizon_config": {
-        "confirmation_tf": "1H",
-        "confirmation_max_candles": 6,
-        "confirmation_escape_atr_factor": 1.0,
-        "confirmation_min_score": 1,
-        "confirmation_strict_score": 2,
-        "entry_zone_margin": 0.004,
-        "entry_zone_margin_atr": 1.2,
-        "exit_t1_close_pct": 0.25,
-        "exit_t2_close_pct": 0.25,
-        "exit_trail_tf": "D1",
-        "exit_trail_atr_mult": {
-          "fx": 5.0,
-          "gold": 6.0,
-          "silver": 6.0,
-          "oil": 5.5,
-          "index": 5.0
+      "timeframe": "SCALP",
+      "horizon": "SCALP",
+      "grade": "B",
+      "score": 1.9,
+      "max_score": 4.2,
+      "score_pct": 45,
+      "score_details": [
+        {
+          "kryss": "Trendbildet (SMA/momentum/align)",
+          "id": "group_trend",
+          "verdi": true,
+          "vekt": 1.2,
+          "poeng": 0.4,
+          "drivers": [
+            "Momentum 20d +"
+          ]
         },
-        "exit_ema_tf": "D1",
-        "exit_ema_period": 9,
-        "exit_timeout_partial_candles": 288,
-        "exit_timeout_partial_pct": 0.5,
-        "exit_timeout_full_hours": 360,
-        "exit_timeout_days": 15,
-        "exit_score_deterioration": 6.0,
-        "exit_geo_spike_atr_mult": 3.0,
-        "sizing_base_risk_usd": 60
+        {
+          "kryss": "COT-posisjonering",
+          "id": "group_positioning",
+          "verdi": true,
+          "vekt": 0.5,
+          "poeng": 0.37,
+          "drivers": [
+            "COT bias align (-5.8%)",
+            "COT momentum +"
+          ]
+        },
+        {
+          "kryss": "Makrobilde (DXY/VIX/renter)",
+          "id": "group_macro",
+          "verdi": true,
+          "vekt": 0.7,
+          "poeng": 0.35,
+          "drivers": [
+            "News risk_off (|s|=1.00) confirms"
+          ]
+        },
+        {
+          "kryss": "Fundamentalt (asset-spesifikt)",
+          "id": "group_fundamental",
+          "verdi": false,
+          "vekt": 0.5,
+          "poeng": 0.0,
+          "drivers": []
+        },
+        {
+          "kryss": "Event-risiko (kalender/geo)",
+          "id": "group_risk",
+          "verdi": true,
+          "vekt": 0.8,
+          "poeng": 0.4,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        {
+          "kryss": "Teknisk struktur (HTF/SMC)",
+          "id": "group_structure",
+          "verdi": true,
+          "vekt": 1.3,
+          "poeng": 0.78,
+          "drivers": [
+            "HTF-nivå w3"
+          ]
+        }
+      ],
+      "driver_groups": {
+        "trend": {
+          "score": 0.33,
+          "weight": 1.2,
+          "drivers": [
+            "Momentum 20d +"
+          ]
+        },
+        "positioning": {
+          "score": 0.74,
+          "weight": 0.5,
+          "drivers": [
+            "COT bias align (-5.8%)",
+            "COT momentum +"
+          ]
+        },
+        "macro": {
+          "score": 0.5,
+          "weight": 0.7,
+          "drivers": [
+            "News risk_off (|s|=1.00) confirms"
+          ]
+        },
+        "fundamental": {
+          "score": 0.0,
+          "weight": 0.5,
+          "drivers": []
+        },
+        "risk": {
+          "score": 0.5,
+          "weight": 0.8,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        "structure": {
+          "score": 0.6,
+          "weight": 1.3,
+          "drivers": [
+            "HTF-nivå w3"
+          ]
+        }
       },
+      "active_driver_groups": 4,
       "data_quality": "fresh",
       "quality_notes": [],
-      "yield_score": 77,
-      "weather_outlook": "tørke",
-      "drivers": [
-        "Struktur: Conab YoY +19.6% (cafe_total) → overflod vs forrige safra",
-        "Bedrock A SELL bekrefter (score 9.0)",
-        "Værstress i Vietnam – Dak Lak (robusta-belte) (tørke)",
-        "2 risiko-regioner"
-      ]
+      "dir_override_reason": null,
+      "current": 26852.44,
+      "entry": 26914.26367,
+      "sl": 27197.98356,
+      "t1": 26342.65039,
+      "t2": 25086.35938,
+      "rr_t1": 2.01,
+      "rr_t2": 6.44,
+      "sl_type": "struktur",
+      "cot_bias": "SHORT",
+      "cot_pct": 5.8,
+      "correlation_group": "us_indices",
+      "adr_utilization": {
+        "pct": 66.4,
+        "ok_for_scalp": true,
+        "available": true
+      },
+      "atr_d1": 833.81431,
+      "horizon_config": {
+        "confirmation_tf": "5min",
+        "confirmation_max_candles": 6,
+        "confirmation_escape_atr_factor": 0.5,
+        "confirmation_min_score": 2,
+        "confirmation_strict_score": 3,
+        "entry_zone_margin": 0.0015,
+        "entry_zone_margin_atr": 0.3,
+        "exit_t1_close_pct": 0.5,
+        "exit_t2_close_pct": 0.25,
+        "exit_trail_tf": "5min",
+        "exit_trail_atr_mult": {
+          "fx": 2.0,
+          "gold": 2.5,
+          "silver": 2.5,
+          "oil": 2.5,
+          "index": 2.0
+        },
+        "exit_ema_tf": "5min",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 8,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_candles": 16,
+        "exit_geo_spike_atr_mult": 2.0,
+        "sizing_base_risk_usd": 20
+      }
     },
     {
-      "key": "Wheat",
-      "name": "Hvete",
+      "key": "Coffee",
+      "name": "Kaffe",
       "action": "SELL",
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "B",
-      "score": 6.5,
+      "score": 6.4,
       "max_score": 18,
-      "current": 568.25,
-      "entry": 568.69,
-      "sl": 589.37,
-      "t1": 517.25,
-      "t2": 510.0,
-      "rr_t1": 2.49,
-      "rr_t2": 2.84,
+      "current": 275.950012,
+      "entry": 276.25,
+      "sl": 290.16,
+      "t1": 250.0,
+      "t2": 240.0,
+      "rr_t1": 1.89,
+      "rr_t2": 2.61,
       "sl_type": "atr_prosent",
       "cot_bias": "bull",
-      "atr_d1": 10.34,
+      "atr_d1": 6.95,
       "source": "agri_fundamental",
-      "correlation_group": "grains",
+      "correlation_group": "softs",
       "horizon_config": {
         "confirmation_tf": "15min",
         "confirmation_max_candles": 8,
@@ -460,13 +728,13 @@
       },
       "data_quality": "fresh",
       "quality_notes": [],
-      "yield_score": 93,
-      "weather_outlook": "tørke",
+      "yield_score": 80,
+      "weather_outlook": "vått",
       "drivers": [
-        "Bedrock A SELL bekrefter (score 9.4)",
-        "Værstress i Australia – Hvetebeltet (tørke)",
-        "COT: bull BLANDET (net +1%)",
-        "Yield utmerket — god produksjon holder prisene nede"
+        "Struktur: Conab YoY +19.6% (cafe_total) → overflod vs forrige safra",
+        "Bedrock A SELL bekrefter (score 9.0)",
+        "Værstress i Brasil – Kafferegionen (vått)",
+        "2 risiko-regioner"
       ]
     },
     {
@@ -476,15 +744,15 @@
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "B",
-      "score": 5.9,
+      "score": 5.6,
       "max_score": 18,
-      "current": 17.620001,
-      "entry": 17.6,
-      "sl": 16.66,
-      "t1": 19.5,
-      "t2": 20.0,
-      "rr_t1": 2.02,
-      "rr_t2": 2.55,
+      "current": 17.690001,
+      "entry": 17.67,
+      "sl": 16.73,
+      "t1": 20.0,
+      "t2": 19.32,
+      "rr_t1": 2.48,
+      "rr_t2": 1.76,
       "sl_type": "atr_prosent",
       "cot_bias": "bull",
       "atr_d1": 0.47,
@@ -520,20 +788,20 @@
       },
       "data_quality": "fresh",
       "quality_notes": [],
-      "yield_score": 73,
-      "weather_outlook": "vått",
+      "yield_score": 72,
+      "weather_outlook": "tørt",
       "drivers": [
         "UNICA: mix sukker 46.6% (-6.2pp) → tight supply",
         "Bedrock A+ BUY bekrefter (score 11.4)",
-        "Værstress i Brasil – São Paulo (Center-South sukker) (vått)",
-        "COT: bull FALLER (net +14%)"
+        "COT: bull FALLER (net +14%)",
+        "UNICA: mix shifter mot etanol (52.8% → 46.6%) — mindre sukker-tilbud"
       ]
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-09T23:10:20Z",
+    "generated_at": "2026-12-10T12:12:53Z",
     "script": "push_signals.py",
-    "macro_date": "2026-12-09 23:06 UTC",
+    "macro_date": "2026-12-10 12:08 UTC",
     "cot_date": "2026-12-01"
   }
 }
