@@ -1,92 +1,13 @@
 {
-  "generated": "2026-12-10T23:00:12+00:00",
+  "generated": "2026-12-11T03:00:12+00:00",
   "source": "Regnbue \u00b7 base-rate-validated setups (Skilling-feed)",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "rows": 22,
   "raw": {
     "schema_version": 1,
-    "generated": "2026-12-10T18:16:14Z",
-    "as_of": "2026-12-08",
+    "generated": "2026-12-11T00:18:15Z",
+    "as_of": "2026-12-09",
     "signals": [
-      {
-        "instrument": "Gold",
-        "ticker": "GOLD",
-        "direction": "SHORT",
-        "grade": "A",
-        "score": -0.5199,
-        "published": false,
-        "entry": 3832.46,
-        "sl": 4111.415,
-        "tp": 3426.61,
-        "rr": 1.455,
-        "atr": 115.9,
-        "reject_reason": "R:R 1.45 < 1.5; base-rate: for f\u00e5 uavhengige analoger (n_eff=24 < 30; n=40); hit-rate nedre CI 21% < 55%; expectancy +0.13R < 0.30R; expectancy CI inkluderer \u22640 (-0.33R)",
-        "base_rate": {
-          "n": 40,
-          "hit_rate": 0.375,
-          "hit_rate_ci": [
-            0.2116,
-            0.5729
-          ],
-          "expectancy_r": 0.1319,
-          "expectancy_ci": [
-            -0.3283,
-            0.5921
-          ],
-          "passes": false,
-          "reason": "for f\u00e5 uavhengige analoger (n_eff=24 < 30; n=40); hit-rate nedre CI 21% < 55%; expectancy +0.13R < 0.30R; expectancy CI inkluderer \u22640 (-0.33R)",
-          "n_eff": 24
-        },
-        "scenario": {
-          "engine": "scenario",
-          "n_paths": 2000,
-          "prob_tp": 0.1845,
-          "prob_sl": 0.442,
-          "prob_time": 0.3735,
-          "expectancy_r": -0.1024,
-          "expectancy_ci": [
-            -0.1454,
-            -0.0594
-          ],
-          "horizon": 30,
-          "cone": {
-            "p05": -0.1454,
-            "p25": -0.0534,
-            "median": 0.0146,
-            "p75": 0.0876,
-            "p95": 0.2015,
-            "prob_up": 0.556
-          }
-        },
-        "data_quality": "ok",
-        "history_years": 15.5,
-        "drivers": [
-          {
-            "name": "series_spread_percentile",
-            "ok": true,
-            "score": -0.9017,
-            "detail": "DGS10-T10YIE = +2.88 (p95)"
-          },
-          {
-            "name": "momentum",
-            "ok": true,
-            "score": -0.9189,
-            "detail": "DTWEXBGS 21d-endring +2.78 (z=+1.58)"
-          },
-          {
-            "name": "etf_flow",
-            "ok": true,
-            "score": -0.1537,
-            "detail": "gld 63d-beholdning -4.3% (z=-0.15)"
-          },
-          {
-            "name": "cot_spec_net_percentile",
-            "ok": true,
-            "score": 0.0897,
-            "detail": "Gold spec-net p54"
-          }
-        ]
-      },
       {
         "instrument": "NatGas",
         "ticker": "Natural Gas",
@@ -157,6 +78,85 @@
             "ok": true,
             "score": -0.641,
             "detail": "NatGas spec-net p18"
+          }
+        ]
+      },
+      {
+        "instrument": "Gold",
+        "ticker": "GOLD",
+        "direction": "SHORT",
+        "grade": "A",
+        "score": -0.5017,
+        "published": false,
+        "entry": 3683.11,
+        "sl": 4111.90875,
+        "tp": 3426.61,
+        "rr": 0.598,
+        "atr": 117.875,
+        "reject_reason": "R:R 0.60 < 1.5; base-rate: for f\u00e5 uavhengige analoger (n_eff=24 < 30; n=36); hit-rate nedre CI 34% < 55%; expectancy -0.04R < 0.30R; expectancy CI inkluderer \u22640 (-0.33R)",
+        "base_rate": {
+          "n": 36,
+          "hit_rate": 0.5278,
+          "hit_rate_ci": [
+            0.3385,
+            0.7094
+          ],
+          "expectancy_r": -0.0387,
+          "expectancy_ci": [
+            -0.3348,
+            0.2574
+          ],
+          "passes": false,
+          "reason": "for f\u00e5 uavhengige analoger (n_eff=24 < 30; n=36); hit-rate nedre CI 34% < 55%; expectancy -0.04R < 0.30R; expectancy CI inkluderer \u22640 (-0.33R)",
+          "n_eff": 24
+        },
+        "scenario": {
+          "engine": "scenario",
+          "n_paths": 2000,
+          "prob_tp": 0.341,
+          "prob_sl": 0.2345,
+          "prob_time": 0.4245,
+          "expectancy_r": -0.116,
+          "expectancy_ci": [
+            -0.1445,
+            -0.0876
+          ],
+          "horizon": 30,
+          "cone": {
+            "p05": -0.1411,
+            "p25": -0.0484,
+            "median": 0.0128,
+            "p75": 0.0819,
+            "p95": 0.2014,
+            "prob_up": 0.558
+          }
+        },
+        "data_quality": "ok",
+        "history_years": 15.5,
+        "drivers": [
+          {
+            "name": "series_spread_percentile",
+            "ok": true,
+            "score": -0.8497,
+            "detail": "DGS10-T10YIE = +2.81 (p92)"
+          },
+          {
+            "name": "momentum",
+            "ok": true,
+            "score": -0.9189,
+            "detail": "DTWEXBGS 21d-endring +2.78 (z=+1.58)"
+          },
+          {
+            "name": "etf_flow",
+            "ok": true,
+            "score": -0.1537,
+            "detail": "gld 63d-beholdning -4.3% (z=-0.15)"
+          },
+          {
+            "name": "cot_spec_net_percentile",
+            "ok": true,
+            "score": 0.0897,
+            "detail": "Gold spec-net p54"
           }
         ]
       },
@@ -401,50 +401,50 @@
         "instrument": "Coffee",
         "ticker": "Coffee",
         "direction": "SHORT",
-        "grade": "A",
-        "score": -0.4078,
+        "grade": "B",
+        "score": -0.3951,
         "published": false,
-        "entry": 288.23,
-        "sl": 297.498929,
+        "entry": 288.26,
+        "sl": 297.371964,
         "tp": 282.1,
-        "rr": 0.661,
-        "atr": 9.195714,
-        "reject_reason": "R:R 0.66 < 1.5; base-rate: for f\u00e5 uavhengige analoger (n_eff=8 < 30; n=12); hit-rate nedre CI 27% < 55%; expectancy -0.04R < 0.30R; expectancy CI inkluderer \u22640 (-0.63R)",
+        "rr": 0.676,
+        "atr": 8.687857,
+        "reject_reason": "R:R 0.68 < 1.5; base-rate: for f\u00e5 uavhengige analoger (n_eff=9 < 30; n=13); hit-rate nedre CI 20% < 55%; expectancy -0.23R < 0.30R; expectancy CI inkluderer \u22640 (-0.80R)",
         "base_rate": {
-          "n": 12,
-          "hit_rate": 0.5833,
+          "n": 13,
+          "hit_rate": 0.4615,
           "hit_rate_ci": [
-            0.2742,
-            0.8384
+            0.2001,
+            0.746
           ],
-          "expectancy_r": -0.0362,
+          "expectancy_r": -0.2321,
           "expectancy_ci": [
-            -0.629,
-            0.5566
+            -0.8009,
+            0.3367
           ],
           "passes": false,
-          "reason": "for f\u00e5 uavhengige analoger (n_eff=8 < 30; n=12); hit-rate nedre CI 27% < 55%; expectancy -0.04R < 0.30R; expectancy CI inkluderer \u22640 (-0.63R)",
-          "n_eff": 8
+          "reason": "for f\u00e5 uavhengige analoger (n_eff=9 < 30; n=13); hit-rate nedre CI 20% < 55%; expectancy -0.23R < 0.30R; expectancy CI inkluderer \u22640 (-0.80R)",
+          "n_eff": 9
         },
         "scenario": {
           "engine": "scenario",
           "n_paths": 2000,
-          "prob_tp": 0.555,
-          "prob_sl": 0.445,
+          "prob_tp": 0.549,
+          "prob_sl": 0.451,
           "prob_time": 0.0,
-          "expectancy_r": -0.0866,
+          "expectancy_r": -0.0886,
           "expectancy_ci": [
-            -0.1229,
-            -0.0504
+            -0.1252,
+            -0.052
           ],
           "horizon": 30,
           "cone": {
-            "p05": -0.174,
-            "p25": -0.0655,
-            "median": 0.0073,
-            "p75": 0.1022,
-            "p95": 0.2551,
-            "prob_up": 0.522
+            "p05": -0.1727,
+            "p25": -0.0698,
+            "median": 0.0112,
+            "p75": 0.1076,
+            "p95": 0.2662,
+            "prob_up": 0.542
           }
         },
         "data_quality": "kort_historikk",
@@ -454,13 +454,13 @@
             "name": "frost_anomaly",
             "ok": true,
             "score": 0.0,
-            "detail": "brazil_sul_minas kaldeste natt 15.9\u00b0C (z=+0.03)"
+            "detail": "brazil_sul_minas kaldeste natt 15.9\u00b0C (z=-0.00)"
           },
           {
             "name": "rainfall_anomaly",
             "ok": true,
-            "score": -0.1769,
-            "detail": "brazil_sul_minas 30d-nedb\u00f8r v\u00e5tt z=+0.82"
+            "score": -0.1136,
+            "detail": "brazil_sul_minas 30d-nedb\u00f8r v\u00e5tt z=+0.89"
           },
           {
             "name": "momentum",
@@ -552,85 +552,6 @@
             "ok": true,
             "score": 0.8846,
             "detail": "Corn spec-net p94"
-          }
-        ]
-      },
-      {
-        "instrument": "EURUSD",
-        "ticker": "EURUSD",
-        "direction": "SHORT",
-        "grade": "B",
-        "score": -0.3272,
-        "published": false,
-        "entry": 1.08928,
-        "sl": 1.128527,
-        "tp": 1.07897,
-        "rr": 0.263,
-        "atr": 0.006349,
-        "reject_reason": "R:R 0.26 < 1.5; base-rate: hit-rate nedre CI 55% < 55%; expectancy +0.06R < 0.30R; expectancy CI inkluderer \u22640 (-0.05R)",
-        "base_rate": {
-          "n": 67,
-          "hit_rate": 0.7015,
-          "hit_rate_ci": [
-            0.5472,
-            0.8204
-          ],
-          "expectancy_r": 0.0567,
-          "expectancy_ci": [
-            -0.0546,
-            0.1681
-          ],
-          "passes": false,
-          "reason": "hit-rate nedre CI 55% < 55%; expectancy +0.06R < 0.30R; expectancy CI inkluderer \u22640 (-0.05R)",
-          "n_eff": 40
-        },
-        "scenario": {
-          "engine": "scenario",
-          "n_paths": 2000,
-          "prob_tp": 0.556,
-          "prob_sl": 0.041,
-          "prob_time": 0.403,
-          "expectancy_r": -0.0121,
-          "expectancy_ci": [
-            -0.0286,
-            0.0044
-          ],
-          "horizon": 30,
-          "cone": {
-            "p05": -0.0307,
-            "p25": -0.0132,
-            "median": -0.0016,
-            "p75": 0.0102,
-            "p95": 0.0287,
-            "prob_up": 0.466
-          }
-        },
-        "data_quality": "ok",
-        "history_years": 15.5,
-        "drivers": [
-          {
-            "name": "series_spread_percentile",
-            "ok": true,
-            "score": -0.6763,
-            "detail": "DGS10-IRLTLT01DEM156N = +1.59 (p84)"
-          },
-          {
-            "name": "momentum",
-            "ok": true,
-            "score": -0.6766,
-            "detail": "DGS2 21d-endring +0.37 (z=+0.82)"
-          },
-          {
-            "name": "cot_spec_net_percentile",
-            "ok": true,
-            "score": -0.141,
-            "detail": "EURUSD spec-net p43"
-          },
-          {
-            "name": "level_percentile",
-            "ok": true,
-            "score": 0.5342,
-            "detail": "VIXCLS niv\u00e5 15.7 = p23"
           }
         ]
       },
@@ -1109,53 +1030,132 @@
         ]
       },
       {
-        "instrument": "Brent",
-        "ticker": "OIL BRENT",
+        "instrument": "EURUSD",
+        "ticker": "EURUSD",
         "direction": "SHORT",
         "grade": "NONE",
-        "score": -0.0846,
+        "score": -0.1451,
         "published": false,
-        "entry": 89.18,
-        "sl": 93.721429,
-        "tp": 88.0,
-        "rr": 0.26,
-        "atr": 3.205714,
-        "reject_reason": "ingen grade (for svakt signal); R:R 0.26 < 1.5; base-rate: expectancy -0.01R < 0.30R; expectancy CI inkluderer \u22640 (-0.17R)",
+        "entry": 1.07623,
+        "sl": 1.128708,
+        "tp": 1.0,
+        "rr": 1.453,
+        "atr": 0.007073,
+        "reject_reason": "ingen grade (for svakt signal); R:R 1.45 < 1.5; base-rate: hit-rate nedre CI 1% < 55%; expectancy +0.10R < 0.30R; expectancy CI inkluderer \u22640 (-0.05R)",
         "base_rate": {
-          "n": 66,
-          "hit_rate": 0.7879,
+          "n": 88,
+          "hit_rate": 0.0341,
           "hit_rate_ci": [
-            0.639,
-            0.8863
+            0.0085,
+            0.1275
           ],
-          "expectancy_r": -0.012,
+          "expectancy_r": 0.1012,
           "expectancy_ci": [
-            -0.1734,
-            0.1495
+            -0.0472,
+            0.2496
           ],
           "passes": false,
-          "reason": "expectancy -0.01R < 0.30R; expectancy CI inkluderer \u22640 (-0.17R)",
-          "n_eff": 40
+          "reason": "hit-rate nedre CI 1% < 55%; expectancy +0.10R < 0.30R; expectancy CI inkluderer \u22640 (-0.05R)",
+          "n_eff": 49
         },
         "scenario": {
           "engine": "scenario",
           "n_paths": 2000,
-          "prob_tp": 0.6705,
-          "prob_sl": 0.3295,
-          "prob_time": 0.0,
-          "expectancy_r": -0.1604,
+          "prob_tp": 0.0,
+          "prob_sl": 0.005,
+          "prob_time": 0.995,
+          "expectancy_r": 0.0368,
           "expectancy_ci": [
-            -0.1864,
-            -0.1343
+            0.0206,
+            0.0531
           ],
           "horizon": 30,
           "cone": {
-            "p05": -0.2606,
-            "p25": -0.1142,
-            "median": -0.0066,
-            "p75": 0.1016,
-            "p95": 0.2728,
-            "prob_up": 0.484
+            "p05": -0.0324,
+            "p25": -0.0139,
+            "median": -0.0025,
+            "p75": 0.0098,
+            "p95": 0.0268,
+            "prob_up": 0.446
+          }
+        },
+        "data_quality": "ok",
+        "history_years": 15.5,
+        "drivers": [
+          {
+            "name": "series_spread_percentile",
+            "ok": true,
+            "score": -0.2543,
+            "detail": "DGS10-IRLTLT01DEM156N = +1.5 (p63)"
+          },
+          {
+            "name": "momentum",
+            "ok": true,
+            "score": -0.5373,
+            "detail": "DGS2 21d-endring +0.27 (z=+0.60)"
+          },
+          {
+            "name": "cot_spec_net_percentile",
+            "ok": true,
+            "score": -0.141,
+            "detail": "EURUSD spec-net p43"
+          },
+          {
+            "name": "level_percentile",
+            "ok": true,
+            "score": 0.5321,
+            "detail": "VIXCLS niv\u00e5 15.7 = p23"
+          }
+        ]
+      },
+      {
+        "instrument": "Brent",
+        "ticker": "OIL BRENT",
+        "direction": "SHORT",
+        "grade": "NONE",
+        "score": -0.0909,
+        "published": false,
+        "entry": 88.46,
+        "sl": 90.058214,
+        "tp": 87.28,
+        "rr": 0.738,
+        "atr": 3.196429,
+        "reject_reason": "ingen grade (for svakt signal); R:R 0.74 < 1.5; base-rate: hit-rate nedre CI 35% < 55%; expectancy -0.14R < 0.30R; expectancy CI inkluderer \u22640 (-0.41R)",
+        "base_rate": {
+          "n": 68,
+          "hit_rate": 0.5,
+          "hit_rate_ci": [
+            0.3537,
+            0.6463
+          ],
+          "expectancy_r": -0.1378,
+          "expectancy_ci": [
+            -0.4059,
+            0.1303
+          ],
+          "passes": false,
+          "reason": "hit-rate nedre CI 35% < 55%; expectancy -0.14R < 0.30R; expectancy CI inkluderer \u22640 (-0.41R)",
+          "n_eff": 41
+        },
+        "scenario": {
+          "engine": "scenario",
+          "n_paths": 2000,
+          "prob_tp": 0.51,
+          "prob_sl": 0.49,
+          "prob_time": 0.0,
+          "expectancy_r": -0.1221,
+          "expectancy_ci": [
+            -0.1602,
+            -0.084
+          ],
+          "horizon": 30,
+          "cone": {
+            "p05": -0.2569,
+            "p25": -0.1171,
+            "median": -0.0092,
+            "p75": 0.1003,
+            "p95": 0.2694,
+            "prob_up": 0.47
           }
         },
         "data_quality": "ok",
@@ -1164,8 +1164,8 @@
           {
             "name": "seasonal_anomaly",
             "ok": true,
-            "score": 0.6723,
-            "detail": "WCESTUS1 vs sesong z=-0.81"
+            "score": 0.6536,
+            "detail": "WCESTUS1 vs sesong z=-0.78"
           },
           {
             "name": "cot_spec_net_percentile",
@@ -1182,7 +1182,7 @@
           {
             "name": "level_percentile",
             "ok": true,
-            "score": -0.6768,
+            "score": -0.6751,
             "detail": "OVX niv\u00e5 75.4 = p84"
           }
         ]
