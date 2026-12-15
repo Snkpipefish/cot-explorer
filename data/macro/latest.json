@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-15 20:40 UTC",
+  "date": "2026-12-15 21:40 UTC",
   "cot_date": "2026-12-08",
   "prices": {
     "VIX": {
-      "price": 24.46,
-      "chg1d": -0.61,
-      "chg5d": 12.05,
-      "chg20d": -3.93
+      "price": 25.4,
+      "chg1d": 3.21,
+      "chg5d": 16.35,
+      "chg20d": -0.24
     },
     "SPX": {
       "price": 7032.5,
@@ -23,10 +23,10 @@
       "source": "bedrock"
     },
     "DXY": {
-      "price": 105.726,
-      "chg1d": -0.18,
-      "chg5d": 0.94,
-      "chg20d": 2.1
+      "price": 105.738,
+      "chg1d": -0.17,
+      "chg5d": 0.95,
+      "chg20d": 2.11
     },
     "EURUSD": {
       "price": 1.075847,
@@ -50,10 +50,10 @@
       "source": "bedrock"
     },
     "USDCHF": {
-      "price": 1.1529,
-      "chg1d": -0.55,
-      "chg5d": -1.74,
-      "chg20d": -3.18
+      "price": 1.1526,
+      "chg1d": -0.58,
+      "chg5d": -1.76,
+      "chg20d": -3.21
     },
     "AUDUSD": {
       "price": 0.644413,
@@ -64,9 +64,9 @@
     },
     "USDNOK": {
       "price": 0.0991,
-      "chg1d": -1.22,
-      "chg5d": -1.91,
-      "chg20d": -4.3
+      "chg1d": -1.26,
+      "chg5d": -1.95,
+      "chg20d": -4.34
     },
     "Brent": {
       "price": 81.660004,
@@ -97,14 +97,14 @@
       "source": "bedrock"
     },
     "HYG": {
-      "price": 76.105,
-      "chg1d": 0.01,
-      "chg5d": -0.14,
-      "chg20d": -0.81
+      "price": 76.07,
+      "chg1d": -0.04,
+      "chg5d": -0.18,
+      "chg20d": -0.86
     },
     "TIP": {
-      "price": 105.075,
-      "chg1d": -0.07,
+      "price": 105.07,
+      "chg1d": -0.08,
       "chg5d": 0.7,
       "chg20d": 0.48
     },
@@ -173,7 +173,7 @@
     }
   },
   "vix_regime": {
-    "value": 24.46,
+    "value": 25.4,
     "label": "Forhøyet – halv størrelse",
     "color": "warn",
     "regime": "elevated"
@@ -227,7 +227,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 100.59,
       "sma200_pos": "over",
@@ -282,8 +282,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 1.0,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.25,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -321,9 +323,11 @@
           "drivers": []
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 1.0,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.0,
@@ -335,7 +339,8 @@
       "group_drivers": [
         "News risk_off (|s|=1.00) confirms",
         "SMA200-align",
-        "Momentum 20d +"
+        "Momentum 20d +",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -812,7 +817,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 1.1433,
       "sma200_pos": "under",
@@ -870,8 +875,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 0.8,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.2,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -914,9 +921,11 @@
           "drivers": []
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 0.8,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.7,
@@ -933,7 +942,8 @@
         "COT momentum +",
         "OI stigende mot retning (advarsel)",
         "Momentum 20d +",
-        "SMC-bekreftelse"
+        "SMC-bekreftelse",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -1434,7 +1444,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 159.22,
       "sma200_pos": "over",
@@ -1489,8 +1499,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 0.8,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.2,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -1530,9 +1542,11 @@
           "drivers": []
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 0.8,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.7,
@@ -1547,7 +1561,8 @@
         "COT momentum +",
         "SMA200-align",
         "Momentum 20d +",
-        "SMC-bekreftelse"
+        "SMC-bekreftelse",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -2064,7 +2079,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 1.3365,
       "sma200_pos": "under",
@@ -2122,8 +2137,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 0.8,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.2,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -2164,9 +2181,11 @@
           "drivers": []
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 0.8,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.0,
@@ -2180,7 +2199,8 @@
         "COT momentum +",
         "OI stigende mot retning (advarsel)",
         "Momentum 20d +",
-        "D1+4H kongruent"
+        "D1+4H kongruent",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -2677,7 +2697,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 0.7005,
       "sma200_pos": "under",
@@ -2734,8 +2754,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 0.8,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.2,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -2777,9 +2799,11 @@
           "drivers": []
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 0.8,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.7,
@@ -2795,7 +2819,8 @@
         "OI stigende mot retning (advarsel)",
         "Momentum 20d +",
         "D1+4H kongruent",
-        "SMC-bekreftelse"
+        "SMC-bekreftelse",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -3248,7 +3273,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 4332.98,
       "sma200_pos": "under",
@@ -3303,8 +3328,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 1.0,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.25,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -3342,9 +3369,11 @@
           "drivers": []
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 1.0,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.0,
@@ -3356,7 +3385,8 @@
       "group_drivers": [
         "Real yields høye (2.79%)",
         "Momentum 20d +",
-        "D1+4H kongruent"
+        "D1+4H kongruent",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -3873,7 +3903,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 64.3904,
       "sma200_pos": "under",
@@ -3930,8 +3960,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 1.0,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.25,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -3971,9 +4003,11 @@
           "drivers": []
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 1.0,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.0,
@@ -3986,7 +4020,8 @@
         "Real yields høye (2.79%)",
         "COT momentum +",
         "OI stigende mot retning (advarsel)",
-        "Momentum 20d +"
+        "Momentum 20d +",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -4513,7 +4548,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 96.2329,
       "sma200_pos": "under",
@@ -4571,8 +4606,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 0.8,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.2,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -4615,9 +4652,11 @@
           ]
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 0.8,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.7,
@@ -4634,7 +4673,8 @@
         "MM percentile 86 (høy)",
         "Momentum 20d +",
         "D1+4H kongruent",
-        "SMC-bekreftelse"
+        "SMC-bekreftelse",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -5132,7 +5172,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 89.629,
       "sma200_pos": "under",
@@ -5190,8 +5230,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 0.8,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.2,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -5235,9 +5277,11 @@
           ]
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 0.8,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.85,
@@ -5256,7 +5300,8 @@
         "Momentum 20d +",
         "D1+4H kongruent",
         "HTF-nivå w5",
-        "SMC-bekreftelse"
+        "SMC-bekreftelse",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -5729,7 +5774,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 7374.79,
       "sma200_pos": "under",
@@ -5770,6 +5815,7 @@
           "vekt": 0.7,
           "poeng": 0.35,
           "drivers": [
+            "VIX elevert — risk-off",
             "News risk_off (|s|=1.00) confirms"
           ]
         },
@@ -5786,8 +5832,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 0.8,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.2,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -5820,6 +5868,7 @@
           "score": 0.5,
           "weight": 0.7,
           "drivers": [
+            "VIX elevert — risk-off",
             "News risk_off (|s|=1.00) confirms"
           ]
         },
@@ -5829,9 +5878,11 @@
           "drivers": []
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 0.8,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.6,
@@ -5843,11 +5894,13 @@
       },
       "active_driver_groups": 4,
       "group_drivers": [
+        "VIX elevert — risk-off",
         "News risk_off (|s|=1.00) confirms",
         "COT bias align (+9.7%)",
         "Momentum 20d +",
         "D1+4H kongruent",
-        "HTF-nivå w3"
+        "HTF-nivå w3",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
@@ -6352,7 +6405,7 @@
       "session_now": {
         "active": false,
         "label": "Off-session",
-        "cet_hour": 21
+        "cet_hour": 22
       },
       "sma200": 28207.37,
       "sma200_pos": "under",
@@ -6391,6 +6444,7 @@
           "vekt": 0.7,
           "poeng": 0.35,
           "drivers": [
+            "VIX elevert — risk-off",
             "News risk_off (|s|=1.00) confirms"
           ]
         },
@@ -6407,8 +6461,10 @@
           "id": "group_risk",
           "verdi": false,
           "vekt": 0.8,
-          "poeng": 0.0,
-          "drivers": []
+          "poeng": 0.2,
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         {
           "kryss": "Teknisk struktur (HTF/SMC)",
@@ -6440,6 +6496,7 @@
           "score": 0.5,
           "weight": 0.7,
           "drivers": [
+            "VIX elevert — risk-off",
             "News risk_off (|s|=1.00) confirms"
           ]
         },
@@ -6449,9 +6506,11 @@
           "drivers": []
         },
         "risk": {
-          "score": 0.0,
+          "score": 0.25,
           "weight": 0.8,
-          "drivers": []
+          "drivers": [
+            "VIX elevert"
+          ]
         },
         "structure": {
           "score": 0.65,
@@ -6464,11 +6523,13 @@
       },
       "active_driver_groups": 3,
       "group_drivers": [
+        "VIX elevert — risk-off",
         "News risk_off (|s|=1.00) confirms",
         "Momentum 20d +",
         "D1+4H kongruent",
         "HTF-nivå w3",
-        "SMC-bekreftelse"
+        "SMC-bekreftelse",
+        "VIX elevert"
       ],
       "horizon": "WATCHLIST",
       "adr_utilization": {
