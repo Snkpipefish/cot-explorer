@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2",
-  "generated": "2026-12-17 23:10 UTC",
+  "generated": "2026-12-18 03:10 UTC",
   "cot_date": "2026-12-08",
   "global_state": {
     "geo_active": true,
@@ -18,23 +18,24 @@
   },
   "signals": [
     {
-      "key": "SPX",
-      "name": "S&P 500",
-      "action": "SELL",
+      "key": "USDJPY",
+      "name": "USD/JPY",
+      "action": "BUY",
       "timeframe": "SWING",
       "horizon": "SWING",
-      "grade": "B",
-      "score": 2.71,
+      "grade": "A",
+      "score": 2.75,
       "max_score": 5.0,
-      "score_pct": 54,
+      "score_pct": 55,
       "score_details": [
         {
           "kryss": "Trendbildet (SMA/momentum/align)",
           "id": "group_trend",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.67,
+          "poeng": 1.0,
           "drivers": [
+            "SMA200-align",
             "Momentum 20d +",
             "D1+4H kongruent"
           ]
@@ -44,20 +45,18 @@
           "id": "group_positioning",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.69,
+          "poeng": 1.0,
           "drivers": [
-            "COT bias align (-9.7%)"
+            "COT momentum +"
           ]
         },
         {
           "kryss": "Makrobilde (DXY/VIX/renter)",
           "id": "group_macro",
-          "verdi": true,
+          "verdi": false,
           "vekt": 1.0,
-          "poeng": 0.5,
-          "drivers": [
-            "News risk_off (|s|=0.60) confirms"
-          ]
+          "poeng": 0.0,
+          "drivers": []
         },
         {
           "kryss": "Fundamentalt (asset-spesifikt)",
@@ -82,35 +81,34 @@
           "id": "group_structure",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.85,
+          "poeng": 0.75,
           "drivers": [
-            "HTF-nivå w5",
+            "HTF-nivå w4",
             "SMC-bekreftelse"
           ]
         }
       ],
       "driver_groups": {
         "trend": {
-          "score": 0.67,
+          "score": 1.0,
           "weight": 1.0,
           "drivers": [
+            "SMA200-align",
             "Momentum 20d +",
             "D1+4H kongruent"
           ]
         },
         "positioning": {
-          "score": 0.69,
+          "score": 1.0,
           "weight": 1.0,
           "drivers": [
-            "COT bias align (-9.7%)"
+            "COT momentum +"
           ]
         },
         "macro": {
-          "score": 0.5,
+          "score": 0.0,
           "weight": 1.0,
-          "drivers": [
-            "News risk_off (|s|=0.60) confirms"
-          ]
+          "drivers": []
         },
         "fundamental": {
           "score": 0.0,
@@ -125,35 +123,201 @@
           ]
         },
         "structure": {
-          "score": 0.85,
+          "score": 0.75,
           "weight": 1.0,
           "drivers": [
-            "HTF-nivå w5",
+            "HTF-nivå w4",
             "SMC-bekreftelse"
           ]
+        }
+      },
+      "active_driver_groups": 3,
+      "data_quality": "fresh",
+      "quality_notes": [],
+      "dir_override_reason": null,
+      "current": 161.32,
+      "entry": 160.748,
+      "sl": 160.47931,
+      "t1": 162.19,
+      "t2": 162.836,
+      "rr_t1": 5.37,
+      "rr_t2": 7.77,
+      "sl_type": "struktur+floor",
+      "cot_bias": "NØYTRAL",
+      "cot_pct": 0.1,
+      "correlation_group": "usd_pairs",
+      "adr_utilization": {
+        "pct": 72.1,
+        "ok_for_scalp": false,
+        "available": true
+      },
+      "atr_d1": 0.89565,
+      "horizon_config": {
+        "confirmation_tf": "15min",
+        "confirmation_max_candles": 8,
+        "confirmation_escape_atr_factor": 0.7,
+        "confirmation_min_score": 2,
+        "confirmation_strict_score": 3,
+        "entry_zone_margin": 0.0025,
+        "entry_zone_margin_atr": 0.7,
+        "exit_t1_close_pct": 0.33,
+        "exit_t2_close_pct": 0.33,
+        "exit_trail_tf": "1H",
+        "exit_trail_atr_mult": {
+          "fx": 3.0,
+          "gold": 4.0,
+          "silver": 4.0,
+          "oil": 3.5,
+          "index": 3.0
+        },
+        "exit_ema_tf": "1H",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 96,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_hours": 120,
+        "exit_be_timeout_hours": 48,
+        "exit_event_close_hours": 2,
+        "exit_geo_spike_atr_mult": 3.0,
+        "sizing_base_risk_usd": 40
+      }
+    },
+    {
+      "key": "Silver",
+      "name": "Sølv",
+      "action": "SELL",
+      "timeframe": "SWING",
+      "horizon": "SWING",
+      "grade": "B",
+      "score": 2.65,
+      "max_score": 5.0,
+      "score_pct": 53,
+      "score_details": [
+        {
+          "kryss": "Trendbildet (SMA/momentum/align)",
+          "id": "group_trend",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.67,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        {
+          "kryss": "COT-posisjonering",
+          "id": "group_positioning",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.35,
+          "drivers": [
+            "COT momentum +",
+            "OI stigende mot retning (advarsel)"
+          ]
+        },
+        {
+          "kryss": "Makrobilde (DXY/VIX/renter)",
+          "id": "group_macro",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.64,
+          "drivers": [
+            "Real yields høye (2.77%)"
+          ]
+        },
+        {
+          "kryss": "Fundamentalt (asset-spesifikt)",
+          "id": "group_fundamental",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 1.0,
+          "drivers": [
+            "Registered oz +1,141,745"
+          ]
+        },
+        {
+          "kryss": "Event-risiko (kalender/geo)",
+          "id": "group_risk",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.5,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        {
+          "kryss": "Teknisk struktur (HTF/SMC)",
+          "id": "group_structure",
+          "verdi": false,
+          "vekt": 1.0,
+          "poeng": 0.0,
+          "drivers": []
+        }
+      ],
+      "driver_groups": {
+        "trend": {
+          "score": 0.67,
+          "weight": 1.0,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        "positioning": {
+          "score": 0.35,
+          "weight": 1.0,
+          "drivers": [
+            "COT momentum +",
+            "OI stigende mot retning (advarsel)"
+          ]
+        },
+        "macro": {
+          "score": 0.64,
+          "weight": 1.0,
+          "drivers": [
+            "Real yields høye (2.77%)"
+          ]
+        },
+        "fundamental": {
+          "score": 1.0,
+          "weight": 1.0,
+          "drivers": [
+            "Registered oz +1,141,745"
+          ]
+        },
+        "risk": {
+          "score": 0.5,
+          "weight": 1.0,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        "structure": {
+          "score": 0.0,
+          "weight": 1.0,
+          "drivers": []
         }
       },
       "active_driver_groups": 4,
       "data_quality": "fresh",
       "quality_notes": [],
       "dir_override_reason": null,
-      "current": 7196.6,
-      "entry": 7287.50977,
-      "sl": 7450.62313,
-      "t1": 6895.52381,
-      "t2": 6895.52381,
-      "rr_t1": 2.4,
-      "rr_t2": 2.4,
+      "current": 43.12,
+      "entry": 46.055,
+      "sl": 46.89479,
+      "t1": 41.381,
+      "t2": 40.052,
+      "rr_t1": 5.57,
+      "rr_t2": 7.15,
       "sl_type": "struktur",
-      "cot_bias": "SHORT",
-      "cot_pct": 9.7,
-      "correlation_group": "us_indices",
+      "cot_bias": "NØYTRAL",
+      "cot_pct": 3.0,
+      "correlation_group": "precious_metals",
       "adr_utilization": {
-        "pct": 92.7,
+        "pct": 70.9,
         "ok_for_scalp": false,
         "available": true
       },
-      "atr_d1": 116.31637,
+      "atr_d1": 1.67957,
       "horizon_config": {
         "confirmation_tf": "15min",
         "confirmation_max_candles": 8,
@@ -192,16 +356,16 @@
       "grade": "B",
       "score": 6.4,
       "max_score": 18,
-      "current": 274.899994,
-      "entry": 275.2,
-      "sl": 289.05,
+      "current": 282.600006,
+      "entry": 282.91,
+      "sl": 297.15,
       "t1": 250.0,
-      "t2": 240.0,
-      "rr_t1": 1.82,
-      "rr_t2": 2.54,
+      "t2": 257.98,
+      "rr_t1": 2.31,
+      "rr_t2": 1.75,
       "sl_type": "atr_prosent",
       "cot_bias": "bull",
-      "atr_d1": 6.93,
+      "atr_d1": 7.12,
       "source": "agri_fundamental",
       "correlation_group": "softs",
       "horizon_config": {
@@ -252,16 +416,16 @@
       "grade": "B",
       "score": 5.6,
       "max_score": 18,
-      "current": 544.75,
-      "entry": 545.17,
-      "sl": 565.0,
-      "t1": 498.5,
-      "t2": 490.0,
-      "rr_t1": 2.35,
-      "rr_t2": 2.78,
+      "current": 551.25,
+      "entry": 551.68,
+      "sl": 571.75,
+      "t1": 510.0,
+      "t2": 498.5,
+      "rr_t1": 2.08,
+      "rr_t2": 2.65,
       "sl_type": "atr_prosent",
       "cot_bias": "bull",
-      "atr_d1": 9.91,
+      "atr_d1": 10.03,
       "source": "agri_fundamental",
       "correlation_group": "grains",
       "horizon_config": {
@@ -305,9 +469,9 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-17T23:10:32Z",
+    "generated_at": "2026-12-18T03:10:18Z",
     "script": "push_signals.py",
-    "macro_date": "2026-12-17 23:06 UTC",
+    "macro_date": "2026-12-18 03:06 UTC",
     "cot_date": "2026-12-08"
   }
 }
