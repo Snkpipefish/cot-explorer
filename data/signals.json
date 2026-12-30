@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2",
-  "generated": "2026-12-29 23:10 UTC",
+  "generated": "2026-12-30 03:11 UTC",
   "cot_date": "2026-12-21",
   "global_state": {
     "geo_active": true,
@@ -17,6 +17,170 @@
     "oil_min_sl_pips": 25
   },
   "signals": [
+    {
+      "key": "Gold",
+      "name": "Gull",
+      "action": "SELL",
+      "timeframe": "SWING",
+      "horizon": "SWING",
+      "grade": "A",
+      "score": 3.35,
+      "max_score": 5.0,
+      "score_pct": 67,
+      "score_details": [
+        {
+          "kryss": "Trendbildet (SMA/momentum/align)",
+          "id": "group_trend",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.67,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        {
+          "kryss": "COT-posisjonering",
+          "id": "group_positioning",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 1.0,
+          "drivers": [
+            "COT momentum +"
+          ]
+        },
+        {
+          "kryss": "Makrobilde (DXY/VIX/renter)",
+          "id": "group_macro",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.69,
+          "drivers": [
+            "Real yields høye (2.87%)"
+          ]
+        },
+        {
+          "kryss": "Fundamentalt (asset-spesifikt)",
+          "id": "group_fundamental",
+          "verdi": false,
+          "vekt": 1.0,
+          "poeng": 0.0,
+          "drivers": []
+        },
+        {
+          "kryss": "Event-risiko (kalender/geo)",
+          "id": "group_risk",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.5,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        {
+          "kryss": "Teknisk struktur (HTF/SMC)",
+          "id": "group_structure",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 1.0,
+          "drivers": [
+            "HTF-nivå w5"
+          ]
+        }
+      ],
+      "driver_groups": {
+        "trend": {
+          "score": 0.67,
+          "weight": 1.0,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        "positioning": {
+          "score": 1.0,
+          "weight": 1.0,
+          "drivers": [
+            "COT momentum +"
+          ]
+        },
+        "macro": {
+          "score": 0.69,
+          "weight": 1.0,
+          "drivers": [
+            "Real yields høye (2.87%)"
+          ]
+        },
+        "fundamental": {
+          "score": 0.0,
+          "weight": 1.0,
+          "drivers": []
+        },
+        "risk": {
+          "score": 0.5,
+          "weight": 1.0,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        "structure": {
+          "score": 1.0,
+          "weight": 1.0,
+          "drivers": [
+            "HTF-nivå w5"
+          ]
+        }
+      },
+      "active_driver_groups": 4,
+      "data_quality": "fresh",
+      "quality_notes": [],
+      "dir_override_reason": null,
+      "current": 3559.7,
+      "entry": 3637.69995,
+      "sl": 3684.31597,
+      "t1": 3455.4808,
+      "t2": 3425.19995,
+      "rr_t1": 3.91,
+      "rr_t2": 4.56,
+      "sl_type": "struktur",
+      "cot_bias": "LONG",
+      "cot_pct": 28.5,
+      "correlation_group": "precious_metals",
+      "adr_utilization": {
+        "pct": 31.1,
+        "ok_for_scalp": true,
+        "available": true
+      },
+      "atr_d1": 83.66429,
+      "horizon_config": {
+        "confirmation_tf": "15min",
+        "confirmation_max_candles": 8,
+        "confirmation_escape_atr_factor": 0.7,
+        "confirmation_min_score": 2,
+        "confirmation_strict_score": 3,
+        "entry_zone_margin": 0.0025,
+        "entry_zone_margin_atr": 0.7,
+        "exit_t1_close_pct": 0.33,
+        "exit_t2_close_pct": 0.33,
+        "exit_trail_tf": "1H",
+        "exit_trail_atr_mult": {
+          "fx": 3.0,
+          "gold": 4.0,
+          "silver": 4.0,
+          "oil": 3.5,
+          "index": 3.0
+        },
+        "exit_ema_tf": "1H",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 96,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_hours": 120,
+        "exit_be_timeout_hours": 48,
+        "exit_event_close_hours": 2,
+        "exit_geo_spike_atr_mult": 3.0,
+        "sizing_base_risk_usd": 40
+      }
+    },
     {
       "key": "EURUSD",
       "name": "EUR/USD",
@@ -138,18 +302,18 @@
       "quality_notes": [],
       "dir_override_reason": null,
       "current": 1.06304,
-      "entry": 1.06917,
-      "sl": 1.07122,
+      "entry": 1.06906,
+      "sl": 1.07111,
       "t1": 1.06293,
-      "t2": 1.06247,
-      "rr_t1": 3.04,
-      "rr_t2": 3.27,
-      "sl_type": "zone+floor",
+      "t2": 1.0627,
+      "rr_t1": 2.99,
+      "rr_t2": 3.11,
+      "sl_type": "struktur+floor",
       "cot_bias": "SHORT",
       "cot_pct": 9.4,
       "correlation_group": "usd_pairs",
       "adr_utilization": {
-        "pct": 36.4,
+        "pct": 21.5,
         "ok_for_scalp": true,
         "available": true
       },
@@ -250,15 +414,15 @@
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "B",
-      "score": 6.4,
+      "score": 6.9,
       "max_score": 18,
-      "current": 17.24,
-      "entry": 17.22,
-      "sl": 16.3,
-      "t1": 19.5,
-      "t2": 18.83,
-      "rr_t1": 2.48,
-      "rr_t2": 1.75,
+      "current": 17.17,
+      "entry": 17.15,
+      "sl": 16.24,
+      "t1": 19.0,
+      "t2": 19.5,
+      "rr_t1": 2.03,
+      "rr_t2": 2.58,
       "sl_type": "atr_prosent",
       "cot_bias": "bull",
       "atr_d1": 0.46,
@@ -294,7 +458,7 @@
       },
       "data_quality": "fresh",
       "quality_notes": [],
-      "yield_score": 67,
+      "yield_score": 66,
       "weather_outlook": "tørke",
       "drivers": [
         "UNICA: mix sukker 47.3% (-5.4pp) → tight supply",
@@ -305,9 +469,9 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-29T23:10:34Z",
+    "generated_at": "2026-12-30T03:11:13Z",
     "script": "push_signals.py",
-    "macro_date": "2026-12-29 23:06 UTC",
+    "macro_date": "2026-12-30 03:07 UTC",
     "cot_date": "2026-12-21"
   }
 }
