@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2",
-  "generated": "2026-12-31 03:10 UTC",
+  "generated": "2026-12-31 07:11 UTC",
   "cot_date": "2026-12-21",
   "global_state": {
     "geo_active": true,
@@ -24,7 +24,7 @@
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "A",
-      "score": 3.0,
+      "score": 3.01,
       "max_score": 5.0,
       "score_pct": 60,
       "score_details": [
@@ -54,9 +54,9 @@
           "id": "group_macro",
           "verdi": true,
           "vekt": 1.0,
-          "poeng": 0.69,
+          "poeng": 0.7,
           "drivers": [
-            "Real yields høye (2.87%)"
+            "Real yields høye (2.89%)"
           ]
         },
         {
@@ -106,10 +106,10 @@
           ]
         },
         "macro": {
-          "score": 0.69,
+          "score": 0.7,
           "weight": 1.0,
           "drivers": [
-            "Real yields høye (2.87%)"
+            "Real yields høye (2.89%)"
           ]
         },
         "fundamental": {
@@ -139,11 +139,11 @@
       "dir_override_reason": null,
       "current": 3533.6,
       "entry": 3731.80005,
-      "sl": 3774.78577,
-      "t1": 3455.4218,
+      "sl": 3784.59296,
+      "t1": 3455.5028,
       "t2": 3425.19995,
-      "rr_t1": 6.43,
-      "rr_t2": 7.13,
+      "rr_t1": 5.23,
+      "rr_t2": 5.81,
       "sl_type": "struktur",
       "cot_bias": "LONG",
       "cot_pct": 28.5,
@@ -184,53 +184,211 @@
       }
     },
     {
+      "key": "Silver",
+      "name": "Sølv",
+      "action": "SELL",
+      "timeframe": "SCALP",
+      "horizon": "SCALP",
+      "grade": "B",
+      "score": 2.07,
+      "max_score": 4.2,
+      "score_pct": 49,
+      "score_details": [
+        {
+          "kryss": "Trendbildet (SMA/momentum/align)",
+          "id": "group_trend",
+          "verdi": true,
+          "vekt": 1.2,
+          "poeng": 0.8,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        {
+          "kryss": "COT-posisjonering",
+          "id": "group_positioning",
+          "verdi": false,
+          "vekt": 0.5,
+          "poeng": 0.0,
+          "drivers": []
+        },
+        {
+          "kryss": "Makrobilde (DXY/VIX/renter)",
+          "id": "group_macro",
+          "verdi": true,
+          "vekt": 0.7,
+          "poeng": 0.49,
+          "drivers": [
+            "Real yields høye (2.89%)"
+          ]
+        },
+        {
+          "kryss": "Fundamentalt (asset-spesifikt)",
+          "id": "group_fundamental",
+          "verdi": false,
+          "vekt": 0.5,
+          "poeng": 0.0,
+          "drivers": []
+        },
+        {
+          "kryss": "Event-risiko (kalender/geo)",
+          "id": "group_risk",
+          "verdi": true,
+          "vekt": 0.8,
+          "poeng": 0.4,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        {
+          "kryss": "Teknisk struktur (HTF/SMC)",
+          "id": "group_structure",
+          "verdi": true,
+          "vekt": 1.3,
+          "poeng": 0.78,
+          "drivers": [
+            "HTF-nivå w3"
+          ]
+        }
+      ],
+      "driver_groups": {
+        "trend": {
+          "score": 0.67,
+          "weight": 1.2,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        "positioning": {
+          "score": 0.0,
+          "weight": 0.5,
+          "drivers": []
+        },
+        "macro": {
+          "score": 0.7,
+          "weight": 0.7,
+          "drivers": [
+            "Real yields høye (2.89%)"
+          ]
+        },
+        "fundamental": {
+          "score": 0.0,
+          "weight": 0.5,
+          "drivers": []
+        },
+        "risk": {
+          "score": 0.5,
+          "weight": 0.8,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        "structure": {
+          "score": 0.6,
+          "weight": 1.3,
+          "drivers": [
+            "HTF-nivå w3"
+          ]
+        }
+      },
+      "active_driver_groups": 3,
+      "data_quality": "fresh",
+      "quality_notes": [],
+      "dir_override_reason": null,
+      "current": 40.274,
+      "entry": 41.133,
+      "sl": 42.06827,
+      "t1": 40.052,
+      "t2": 38.46176,
+      "rr_t1": 1.16,
+      "rr_t2": 2.86,
+      "sl_type": "struktur",
+      "cot_bias": "NØYTRAL",
+      "cot_pct": 2.7,
+      "correlation_group": "precious_metals",
+      "adr_utilization": {
+        "pct": null,
+        "ok_for_scalp": true,
+        "available": false
+      },
+      "atr_d1": 1.27307,
+      "horizon_config": {
+        "confirmation_tf": "5min",
+        "confirmation_max_candles": 6,
+        "confirmation_escape_atr_factor": 0.5,
+        "confirmation_min_score": 2,
+        "confirmation_strict_score": 3,
+        "entry_zone_margin": 0.0015,
+        "entry_zone_margin_atr": 0.3,
+        "exit_t1_close_pct": 0.5,
+        "exit_t2_close_pct": 0.25,
+        "exit_trail_tf": "5min",
+        "exit_trail_atr_mult": {
+          "fx": 2.0,
+          "gold": 2.5,
+          "silver": 2.5,
+          "oil": 2.5,
+          "index": 2.0
+        },
+        "exit_ema_tf": "5min",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 8,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_candles": 16,
+        "exit_geo_spike_atr_mult": 2.0,
+        "sizing_base_risk_usd": 20
+      }
+    },
+    {
       "key": "Sugar",
       "name": "Sukker",
       "action": "BUY",
-      "timeframe": "SWING",
-      "horizon": "SWING",
-      "grade": "B",
-      "score": 6.9,
+      "timeframe": "MAKRO",
+      "horizon": "MAKRO",
+      "grade": "A",
+      "score": 7.2,
       "max_score": 18,
       "current": 16.950001,
       "entry": 16.93,
-      "sl": 16.03,
-      "t1": 18.84,
-      "t2": 19.0,
-      "rr_t1": 2.12,
-      "rr_t2": 2.3,
+      "sl": 15.58,
+      "t1": 19.0,
+      "t2": 18.51,
+      "rr_t1": 1.53,
+      "rr_t2": 1.17,
       "sl_type": "atr_prosent",
       "cot_bias": "bull",
       "atr_d1": 0.45,
       "source": "agri_fundamental",
       "correlation_group": "softs",
       "horizon_config": {
-        "confirmation_tf": "15min",
-        "confirmation_max_candles": 8,
-        "confirmation_escape_atr_factor": 0.7,
-        "confirmation_min_score": 2,
-        "confirmation_strict_score": 3,
-        "entry_zone_margin": 0.0025,
-        "entry_zone_margin_atr": 0.7,
-        "exit_t1_close_pct": 0.33,
-        "exit_t2_close_pct": 0.33,
-        "exit_trail_tf": "1H",
+        "confirmation_tf": "1H",
+        "confirmation_max_candles": 6,
+        "confirmation_escape_atr_factor": 1.0,
+        "confirmation_min_score": 1,
+        "confirmation_strict_score": 2,
+        "entry_zone_margin": 0.004,
+        "entry_zone_margin_atr": 1.2,
+        "exit_t1_close_pct": 0.25,
+        "exit_t2_close_pct": 0.25,
+        "exit_trail_tf": "D1",
         "exit_trail_atr_mult": {
-          "fx": 3.0,
-          "gold": 4.0,
-          "silver": 4.0,
-          "oil": 3.5,
-          "index": 3.0
+          "fx": 5.0,
+          "gold": 6.0,
+          "silver": 6.0,
+          "oil": 5.5,
+          "index": 5.0
         },
-        "exit_ema_tf": "1H",
+        "exit_ema_tf": "D1",
         "exit_ema_period": 9,
-        "exit_timeout_partial_candles": 96,
+        "exit_timeout_partial_candles": 288,
         "exit_timeout_partial_pct": 0.5,
-        "exit_timeout_full_hours": 120,
-        "exit_be_timeout_hours": 48,
-        "exit_event_close_hours": 2,
+        "exit_timeout_full_hours": 360,
+        "exit_timeout_days": 15,
+        "exit_score_deterioration": 6.0,
         "exit_geo_spike_atr_mult": 3.0,
-        "sizing_base_risk_usd": 40
+        "sizing_base_risk_usd": 60
       },
       "data_quality": "fresh",
       "quality_notes": [],
@@ -297,7 +455,7 @@
       "yield_score": 91,
       "weather_outlook": "tørke",
       "drivers": [
-        "Bedrock A SELL bekrefter (score 8.8)",
+        "Bedrock A SELL bekrefter (score 8.9)",
         "Værstress i Australia – Hvetebeltet (tørke)",
         "2 risiko-regioner",
         "COT: bear BLANDET (net -3%)"
@@ -305,9 +463,9 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-31T03:10:39Z",
+    "generated_at": "2026-12-31T07:11:12Z",
     "script": "push_signals.py",
-    "macro_date": "2026-12-31 03:06 UTC",
+    "macro_date": "2026-12-31 07:07 UTC",
     "cot_date": "2026-12-21"
   }
 }
