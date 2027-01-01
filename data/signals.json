@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2",
-  "generated": "2026-12-31 23:03 UTC",
+  "generated": "2027-01-01 03:01 UTC",
   "cot_date": "2026-12-21",
   "global_state": {
     "geo_active": true,
@@ -56,7 +56,7 @@
           "vekt": 1.0,
           "poeng": 0.5,
           "drivers": [
-            "News risk_off (|s|=0.50) confirms"
+            "News risk_off (|s|=0.75) confirms"
           ]
         },
         {
@@ -108,7 +108,7 @@
           "score": 0.5,
           "weight": 1.0,
           "drivers": [
-            "News risk_off (|s|=0.50) confirms"
+            "News risk_off (|s|=0.75) confirms"
           ]
         },
         "fundamental": {
@@ -142,7 +142,7 @@
       "t2": 1.26645,
       "rr_t1": 3.04,
       "rr_t2": 3.04,
-      "sl_type": "struktur",
+      "sl_type": "struktur+floor",
       "cot_bias": "NØYTRAL",
       "cot_pct": 0.7,
       "correlation_group": "usd_pairs",
@@ -350,6 +350,174 @@
       }
     },
     {
+      "key": "Silver",
+      "name": "Sølv",
+      "action": "SELL",
+      "timeframe": "SWING",
+      "horizon": "SWING",
+      "grade": "A",
+      "score": 2.83,
+      "max_score": 5.0,
+      "score_pct": 57,
+      "score_details": [
+        {
+          "kryss": "Trendbildet (SMA/momentum/align)",
+          "id": "group_trend",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.67,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        {
+          "kryss": "COT-posisjonering",
+          "id": "group_positioning",
+          "verdi": false,
+          "vekt": 1.0,
+          "poeng": 0.0,
+          "drivers": []
+        },
+        {
+          "kryss": "Makrobilde (DXY/VIX/renter)",
+          "id": "group_macro",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.52,
+          "drivers": [
+            "DXY sterk +1.0%",
+            "Real yields høye (2.90%)"
+          ]
+        },
+        {
+          "kryss": "Fundamentalt (asset-spesifikt)",
+          "id": "group_fundamental",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 1.0,
+          "drivers": [
+            "Registered oz +1,186,083"
+          ]
+        },
+        {
+          "kryss": "Event-risiko (kalender/geo)",
+          "id": "group_risk",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.5,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        {
+          "kryss": "Teknisk struktur (HTF/SMC)",
+          "id": "group_structure",
+          "verdi": true,
+          "vekt": 1.0,
+          "poeng": 0.65,
+          "drivers": [
+            "HTF-nivå w3",
+            "SMC-bekreftelse"
+          ]
+        }
+      ],
+      "driver_groups": {
+        "trend": {
+          "score": 0.67,
+          "weight": 1.0,
+          "drivers": [
+            "Momentum 20d +",
+            "D1+4H kongruent"
+          ]
+        },
+        "positioning": {
+          "score": 0.0,
+          "weight": 1.0,
+          "drivers": []
+        },
+        "macro": {
+          "score": 0.52,
+          "weight": 1.0,
+          "drivers": [
+            "DXY sterk +1.0%",
+            "Real yields høye (2.90%)"
+          ]
+        },
+        "fundamental": {
+          "score": 1.0,
+          "weight": 1.0,
+          "drivers": [
+            "Registered oz +1,186,083"
+          ]
+        },
+        "risk": {
+          "score": 0.5,
+          "weight": 1.0,
+          "drivers": [
+            "Geo aktiv"
+          ]
+        },
+        "structure": {
+          "score": 0.65,
+          "weight": 1.0,
+          "drivers": [
+            "HTF-nivå w3",
+            "SMC-bekreftelse"
+          ]
+        }
+      },
+      "active_driver_groups": 4,
+      "data_quality": "fresh",
+      "quality_notes": [],
+      "dir_override_reason": null,
+      "current": 40.274,
+      "entry": 42.746,
+      "sl": 43.48327,
+      "t1": 40.052,
+      "t2": 38.46356,
+      "rr_t1": 3.65,
+      "rr_t2": 5.81,
+      "sl_type": "struktur",
+      "cot_bias": "NØYTRAL",
+      "cot_pct": 2.7,
+      "correlation_group": "precious_metals",
+      "adr_utilization": {
+        "pct": null,
+        "ok_for_scalp": true,
+        "available": false
+      },
+      "atr_d1": 1.27307,
+      "horizon_config": {
+        "confirmation_tf": "15min",
+        "confirmation_max_candles": 8,
+        "confirmation_escape_atr_factor": 0.7,
+        "confirmation_min_score": 2,
+        "confirmation_strict_score": 3,
+        "entry_zone_margin": 0.0025,
+        "entry_zone_margin_atr": 0.7,
+        "exit_t1_close_pct": 0.33,
+        "exit_t2_close_pct": 0.33,
+        "exit_trail_tf": "1H",
+        "exit_trail_atr_mult": {
+          "fx": 3.0,
+          "gold": 4.0,
+          "silver": 4.0,
+          "oil": 3.5,
+          "index": 3.0
+        },
+        "exit_ema_tf": "1H",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 96,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_hours": 120,
+        "exit_be_timeout_hours": 48,
+        "exit_event_close_hours": 2,
+        "exit_geo_spike_atr_mult": 3.0,
+        "sizing_base_risk_usd": 40
+      }
+    },
+    {
       "key": "SPX",
       "name": "S&P 500",
       "action": "SELL",
@@ -390,7 +558,7 @@
           "vekt": 1.0,
           "poeng": 0.5,
           "drivers": [
-            "News risk_off (|s|=0.50) confirms"
+            "News risk_off (|s|=0.75) confirms"
           ]
         },
         {
@@ -444,7 +612,7 @@
           "score": 0.5,
           "weight": 1.0,
           "drivers": [
-            "News risk_off (|s|=0.50) confirms"
+            "News risk_off (|s|=0.75) confirms"
           ]
         },
         "fundamental": {
@@ -635,21 +803,21 @@
       "dir_override_reason": null,
       "current": 162.75,
       "entry": 162.73599,
-      "sl": 162.51789,
+      "sl": 162.52036,
       "t1": 163.979,
       "t2": 163.979,
-      "rr_t1": 5.7,
-      "rr_t2": 5.7,
+      "rr_t1": 5.76,
+      "rr_t2": 5.76,
       "sl_type": "struktur+floor",
       "cot_bias": "SHORT",
       "cot_pct": 4.9,
       "correlation_group": "usd_pairs",
       "adr_utilization": {
-        "pct": 33.6,
+        "pct": 33.9,
         "ok_for_scalp": true,
         "available": true
       },
-      "atr_d1": 0.727,
+      "atr_d1": 0.71879,
       "horizon_config": {
         "confirmation_tf": "15min",
         "confirmation_max_candles": 8,
@@ -688,16 +856,16 @@
       "grade": "A",
       "score": 7.4,
       "max_score": 18,
-      "current": 17.110001,
-      "entry": 17.09,
-      "sl": 15.72,
-      "t1": 18.23,
+      "current": 17.0,
+      "entry": 16.98,
+      "sl": 15.62,
+      "t1": 18.11,
       "t2": 18.5,
       "rr_t1": 0.83,
-      "rr_t2": 1.03,
+      "rr_t2": 1.12,
       "sl_type": "atr_prosent",
       "cot_bias": "bull",
-      "atr_d1": 0.46,
+      "atr_d1": 0.45,
       "source": "agri_fundamental",
       "correlation_group": "softs",
       "horizon_config": {
@@ -740,13 +908,73 @@
       ]
     },
     {
+      "key": "Coffee",
+      "name": "Kaffe",
+      "action": "SELL",
+      "timeframe": "MAKRO",
+      "horizon": "MAKRO",
+      "grade": "A",
+      "score": 7.2,
+      "max_score": 18,
+      "current": 281.450012,
+      "entry": 281.75,
+      "sl": 303.03,
+      "t1": 264.02,
+      "t2": 260.0,
+      "rr_t1": 0.83,
+      "rr_t2": 1.02,
+      "sl_type": "atr_prosent",
+      "cot_bias": "bull",
+      "atr_d1": 7.09,
+      "source": "agri_fundamental",
+      "correlation_group": "softs",
+      "horizon_config": {
+        "confirmation_tf": "1H",
+        "confirmation_max_candles": 6,
+        "confirmation_escape_atr_factor": 1.0,
+        "confirmation_min_score": 1,
+        "confirmation_strict_score": 2,
+        "entry_zone_margin": 0.004,
+        "entry_zone_margin_atr": 1.2,
+        "exit_t1_close_pct": 0.25,
+        "exit_t2_close_pct": 0.25,
+        "exit_trail_tf": "D1",
+        "exit_trail_atr_mult": {
+          "fx": 5.0,
+          "gold": 6.0,
+          "silver": 6.0,
+          "oil": 5.5,
+          "index": 5.0
+        },
+        "exit_ema_tf": "D1",
+        "exit_ema_period": 9,
+        "exit_timeout_partial_candles": 288,
+        "exit_timeout_partial_pct": 0.5,
+        "exit_timeout_full_hours": 360,
+        "exit_timeout_days": 15,
+        "exit_score_deterioration": 6.0,
+        "exit_geo_spike_atr_mult": 3.0,
+        "sizing_base_risk_usd": 60
+      },
+      "data_quality": "fresh",
+      "quality_notes": [],
+      "yield_score": 100,
+      "weather_outlook": "tørt",
+      "drivers": [
+        "Krysssjekk: yield_score 100 + Conab YoY +19.6% → supply-overflod bekreftet",
+        "Struktur: Conab YoY +19.6% (cafe_total) → overflod vs forrige safra",
+        "Bedrock A SELL bekrefter (score 10.2)",
+        "Værstress i Vietnam – Dak Lak (robusta-belte) (tørt)"
+      ]
+    },
+    {
       "key": "Wheat",
       "name": "Hvete",
       "action": "SELL",
       "timeframe": "SWING",
       "horizon": "SWING",
       "grade": "B",
-      "score": 6.5,
+      "score": 6.6,
       "max_score": 18,
       "current": 549.25,
       "entry": 549.68,
@@ -790,20 +1018,20 @@
       },
       "data_quality": "fresh",
       "quality_notes": [],
-      "yield_score": 91,
-      "weather_outlook": "tørke",
+      "yield_score": 98,
+      "weather_outlook": "vått",
       "drivers": [
         "Bedrock A SELL bekrefter (score 8.9)",
-        "Værstress i Australia – Hvetebeltet (tørke)",
         "COT: bear BLANDET (net -3%)",
-        "Yield utmerket — god produksjon holder prisene nede"
+        "Yield utmerket — god produksjon holder prisene nede",
+        "Bedrock: A SELL makro publisert (score 8.9)"
       ]
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-31T23:03:14Z",
+    "generated_at": "2027-01-01T03:01:54Z",
     "script": "push_signals.py",
-    "macro_date": "2026-12-31 23:01 UTC",
+    "macro_date": "2027-01-01 03:00 UTC",
     "cot_date": "2026-12-21"
   }
 }
